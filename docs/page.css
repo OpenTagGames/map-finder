@@ -61,3 +61,8 @@ main { padding-top: 6px; } .controls { display: flex; gap: 8px; align-items: cen
 #words dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px 18px; margin: 6px 0; } dt, dd { margin: 0; } dd { font-size: 22px; font-weight: 700; color: var(--text); line-height: 1.2; } #words dl span { display: block; line-height: 1.35; } #words .how { color: var(--text); font-size: 18px; } #words p > a { padding: 4px 14px 4px 0; } #words .credit a { padding-right: 0; } @media (min-width: 700px) { .range.wide { grid-column: span 2; } }
 /* on a phone the buttons are one row to swipe, so the maps start on the first screen */
 @media (max-width: 600px) { .foot { gap: 8px; } .foot button { font-size: 15px; padding: 8px 11px; } #tally { font-size: 17px; } }
+
+/* cards out of sight cost nothing */
+.cards .card { content-visibility: auto; contain-intrinsic-size: auto 310px; }
+.tiny .cards { grid-template-columns: repeat(auto-fill, minmax(min(46%, 158px), 1fr)); gap: 8px; } .tiny .cards .card { contain-intrinsic-size: auto 150px; border-radius: 9px; }
+.tiny .cards .pic { height: 116px; padding: 4px; } .tiny .cards .text { padding: 2px 8px 6px; } .tiny .name strong { font-size: 14px; } .tiny .cards .maker, .tiny .cards .kind, .tiny .cards .fact, .tiny .cards .go { display: none; }

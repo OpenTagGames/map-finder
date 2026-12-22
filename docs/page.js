@@ -117,7 +117,8 @@ const MOODS = {
   'Tight lanes': (i) => D.narrowest[i] >= 2 && D.narrowest[i] <= 6 && D.floor[i] > 400, 'Wide open': (i) => D.narrowest[i] >= 12 && D.wall_shape[i] < 2.2 && D.floor[i] > 400, 'Small and quick': (i) => D.floor[i] >= 250 && D.floor[i] < 460 && D.flag_steps[i] > 8,
   'A long way home': (i) => D.flag_steps[i] >= 55, 'Boosts everywhere': (i) => D.boosts[i] >= 16, 'No boosts at all': (i) => !D.boosts[i] && !D.bombs[i] && D.floor[i] > 500, 'Portal maze': (i) => D.portals[i] >= 6, 'Spike garden': (i) => D.spikes[i] >= 40, 'Surprise me': () => true,
 };
-let within = '', mood = '', shown = 12, list = [], seed = 1, asked = { chips: [], tests: [] }, who = '';
+const STEP = 60;
+let within = '', mood = '', shown = 60, stop = 600, list = [], seed = 1, asked = { chips: [], tests: [] }, who = '';
 /* name in the address: [title, the fact, what "down" and "up" are called]. A map without the fact comes last either way */
 const MOST = ['Most first', 'Fewest first'], LONG = ['Longest first', 'Shortest first'], SORTS = {
   best: ['Best fit'], plays: ['Most played', 'plays', MOST], name: ['Name', null, ['A to Z', 'Z to A']], new: ['Age', 'n', ['Newest first', 'Oldest first']],
@@ -191,7 +192,7 @@ function find() {
   if (by_ && mood !== 'Surprise me') list.sort(by_);
   const words = SORTS[$('sort').value][2]; $('way').hidden = !words; if (words) $('way').textContent = words[+up];
   $('numbers').setAttribute('aria-pressed', String(F.withNumbers()));
-  shown = 12; at = 0; write(); draw(0);
+  shown = STEP; stop = 10 * STEP; at = 0; write(); draw(0);
 }
 /* the whole search is in the address, so it can be sent as a link */
 function write() {
@@ -231,7 +232,7 @@ function draw(from) {
   $('by').hidden = !who; if (who) $('whose').textContent = `Maps by ${who}`;
   if (single) { surprise(!from && !document.body.dataset.ready); return; }
   for (const i of list.slice(from, shown)) card($('cards'), i);
-  count(); $('next').hidden = shown >= list.length;
+  count(); $('next').hidden = shown >= list.length; if (!$('next').hidden) $('next').textContent = `Show ${num(Math.min(10 * STEP, list.length - shown))} more of ${num(list.length)}`;
 }
 const count = () => { $('found').textContent = !whole ? `Reading ${num(N_ALL)} maps.` : list.length ? `${maps(list.length)} found.${asked.like >= 0 && $('sort').value === 'best' ? ' The closest first.' : ''}` : 'No map fits. Take one wish away.'; };
 /* Surprise me: one big map at a time, through the shuffled list */
@@ -392,7 +393,15 @@ for (const a of document.querySelectorAll('.try a')) a.onclick = (e) => { e.prev
 $('all').onclick = () => { history.pushState(null, '', location.pathname + location.search); told = null; route(); find(); };
 addEventListener('hashchange', () => { if (whole && route()) { find(); scrollTo(0, 0); } });
 addEventListener('popstate', () => { if (whole && route()) find(); });
-$('next').onclick = () => { const from = shown; shown += 12; draw(from); };
+/* sixty at a time, by themselves as you scroll; after every six hundred the button asks, so the end of the page can be reached */
+const further = () => { const from = shown; shown += STEP; draw(from); };
+$('next').onclick = () => { stop = shown + 10 * STEP; further(); };
+new IntersectionObserver(([e]) => { if (e.isIntersecting) onward(); }, { rootMargin: '1800px' }).observe($('end'));
+function onward() { if (!whole || $('next').hidden || shown >= stop || $('end').getBoundingClientRect().top > innerHeight + 1800) return; further(); requestAnimationFrame(onward); }
+/* small pictures: many maps in one view, the rest of a card after a press on it */
+const tiny = (on) => { document.body.classList.toggle('tiny', on); $('tiny').setAttribute('aria-pressed', String(on)); };
+try { tiny(localStorage.getItem('tiny') === '1'); } catch { /* no storage */ }
+$('tiny').onclick = () => { const on = !document.body.classList.contains('tiny'); tiny(on); try { localStorage.setItem('tiny', on ? '1' : ''); } catch { /* no storage */ } onward(); };
 Object.keys(PARTS).forEach((k, j) => { const l = add($('weights'), 'label', { textContent: PARTS[k][0] }), r = add(l, 'input', { type: 'range', min: 0, max: 50, value: weight[j], id: `w-${k}` }); r.disabled = true; r.onchange = () => { weight[j] = +r.value; find(); }; });
 
 /* the first screen, then everything else behind it */
