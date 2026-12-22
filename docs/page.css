@@ -66,3 +66,8 @@ main { padding-top: 6px; } .controls { display: flex; gap: 8px; align-items: cen
 .cards .card { content-visibility: auto; contain-intrinsic-size: auto 310px; }
 .tiny .cards { grid-template-columns: repeat(auto-fill, minmax(min(46%, 158px), 1fr)); gap: 8px; } .tiny .cards .card { contain-intrinsic-size: auto 150px; border-radius: 9px; }
 .tiny .cards .pic { height: 116px; padding: 4px; } .tiny .cards .text { padding: 2px 8px 6px; } .tiny .name strong { font-size: 14px; } .tiny .cards .maker, .tiny .cards .kind, .tiny .cards .fact, .tiny .cards .go { display: none; }
+
+/* the pages stay in reach at the bottom of the window */
+.leafs { position: sticky; bottom: 0; z-index: 3; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 6px 10px; margin: 14px -12px 0; padding: 8px 12px; background: rgba(16, 20, 24, .96); border-top: 1px solid #2c343b; } .leafs[hidden] { display: none; }
+#leaves, #jump { display: flex; align-items: center; gap: 4px; } #leaves button { min-width: 38px; } #leaves [aria-current] { background: var(--main); color: #14181c; border-color: var(--main); } #leaf { width: 104px; } #jump label { white-space: nowrap; }
+@media (max-width: 640px) { #jump { order: 9; } #leaves button { min-width: 32px; padding-inline: 6px; } }

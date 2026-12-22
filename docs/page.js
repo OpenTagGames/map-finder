@@ -117,8 +117,7 @@ const MOODS = {
   'Tight lanes': (i) => D.narrowest[i] >= 2 && D.narrowest[i] <= 6 && D.floor[i] > 400, 'Wide open': (i) => D.narrowest[i] >= 12 && D.wall_shape[i] < 2.2 && D.floor[i] > 400, 'Small and quick': (i) => D.floor[i] >= 250 && D.floor[i] < 460 && D.flag_steps[i] > 8,
   'A long way home': (i) => D.flag_steps[i] >= 55, 'Boosts everywhere': (i) => D.boosts[i] >= 16, 'No boosts at all': (i) => !D.boosts[i] && !D.bombs[i] && D.floor[i] > 500, 'Portal maze': (i) => D.portals[i] >= 6, 'Spike garden': (i) => D.spikes[i] >= 40, 'Surprise me': () => true,
 };
-const STEP = 60;
-let within = '', mood = '', shown = 60, stop = 600, list = [], seed = 1, asked = { chips: [], tests: [] }, who = '';
+let within = '', mood = '', leaf = 1, wanted = 1, list = [], seed = 1, asked = { chips: [], tests: [] }, who = '';
 /* name in the address: [title, the fact, what "down" and "up" are called]. A map without the fact comes last either way */
 const MOST = ['Most first', 'Fewest first'], LONG = ['Longest first', 'Shortest first'], SORTS = {
   best: ['Best fit'], plays: ['Most played', 'plays', MOST], name: ['Name', null, ['A to Z', 'Z to A']], new: ['Age', 'n', ['Newest first', 'Oldest first']],
@@ -192,7 +191,7 @@ function find() {
   if (by_ && mood !== 'Surprise me') list.sort(by_);
   const words = SORTS[$('sort').value][2]; $('way').hidden = !words; if (words) $('way').textContent = words[+up];
   $('numbers').setAttribute('aria-pressed', String(F.withNumbers()));
-  shown = STEP; stop = 10 * STEP; at = 0; write(); draw(0);
+  leaf = Math.min(last(), wanted); wanted = 1; at = 0; write(); draw(0);
 }
 /* the whole search is in the address, so it can be sent as a link */
 function write() {
@@ -202,6 +201,7 @@ function write() {
   F.write(to);
   if ($('sort').value !== 'best') to.set('sort', $('sort').value + (up ? '.up' : ''));
   if (weight.join() !== WEIGHT.join()) to.set('weights', weight.join('.'));
+  if (leaf > 1) to.set('page', leaf);
   const hash = String(to); told = hash;
   if (hash !== location.hash.slice(1)) history.replaceState(null, '', hash ? `#${hash}` : location.pathname + location.search);
 }
@@ -231,14 +231,14 @@ function draw(from) {
   $('cards').hidden = single; $('one').hidden = !single;
   $('by').hidden = !who; if (who) $('whose').textContent = `Maps by ${who}`;
   if (single) { surprise(!from && !document.body.dataset.ready); return; }
-  for (const i of list.slice(from, shown)) card($('cards'), i);
-  count(); $('next').hidden = shown >= list.length; if (!$('next').hidden) $('next').textContent = `Show ${num(Math.min(10 * STEP, list.length - shown))} more of ${num(list.length)}`;
+  for (const i of list.slice((leaf - 1) * size(), leaf * size())) card($('cards'), i);
+  count(); pages();
 }
 const count = () => { $('found').textContent = !whole ? `Reading ${num(N_ALL)} maps.` : list.length ? `${maps(list.length)} found.${asked.like >= 0 && $('sort').value === 'best' ? ' The closest first.' : ''}` : 'No map fits. Take one wish away.'; };
 /* Surprise me: one big map at a time, through the shuffled list */
 let at = 0;
 function surprise(still) {
-  const box = $('one'); box.replaceChildren(); count(); $('next').hidden = true;
+  const box = $('one'); box.replaceChildren(); count(); $('leafs').hidden = true;
   if (!list.length) return;
   const i = list[at % list.length], c = add(box, 'article', { className: 'card big' });
   framed(c, i);
@@ -373,7 +373,7 @@ function route() {
   who = from_.get('by') ?? ''; $('q').value = who ? '' : from_.get('q') ?? ''; mood = Object.hasOwn(MOODS, m) ? m : ''; seed = parseInt(from_.get('seed'), 10) || seed;
   $('sort').value = Object.hasOwn(SORTS, k) && !$('sort').querySelector(`[value=${k}]`)?.disabled ? k : 'best'; up = turn === 'up';
   WEIGHT.forEach((v, j) => { weight[j] = w.length === 6 && w[j] >= 0 && w[j] <= 50 ? w[j] : v; $('weights').querySelectorAll('input')[j].value = weight[j]; });
-  F.read(from_); search_by(who || !from_.get('q') ? '' : from_.get('in') ?? '');
+  wanted = Math.max(1, parseInt(from_.get('page'), 10) || 1); F.read(from_); search_by(who || !from_.get('q') ? '' : from_.get('in') ?? '');
   pressed(); if (big.open) big.close(); return true;
 }
 /* a new search from a link on the page: everything else is taken away */
@@ -393,15 +393,28 @@ for (const a of document.querySelectorAll('.try a')) a.onclick = (e) => { e.prev
 $('all').onclick = () => { history.pushState(null, '', location.pathname + location.search); told = null; route(); find(); };
 addEventListener('hashchange', () => { if (whole && route()) { find(); scrollTo(0, 0); } });
 addEventListener('popstate', () => { if (whole && route()) find(); });
-/* sixty at a time, by themselves as you scroll; after every six hundred the button asks, so the end of the page can be reached */
-const further = () => { const from = shown; shown += STEP; draw(from); };
-$('next').onclick = () => { stop = shown + 10 * STEP; further(); };
-new IntersectionObserver(([e]) => { if (e.isIntersecting) onward(); }, { rootMargin: '1800px' }).observe($('end'));
-function onward() { if (!whole || $('next').hidden || shown >= stop || $('end').getBoundingClientRect().top > innerHeight + 1800) return; further(); requestAnimationFrame(onward); }
+/* numbered pages: any of them is one press away, and the address remembers it */
+const size = () => (document.body.classList.contains('tiny') ? 180 : 60), last = () => Math.max(1, Math.ceil(list.length / size()));
+function go(n, still) {
+  leaf = Math.min(last(), Math.max(1, Math.round(n) || 1)); write(); draw(0);
+  if (!still) scrollTo(0, 0);
+}
+function pages() {
+  const all = last(), some = new Set([1, all, ...[-2, -1, 0, 1, 2].map((d) => leaf + d)].filter((n) => n >= 1 && n <= all));
+  $('leafs').hidden = all < 2 || mood === 'Surprise me'; const box = $('leaves'); box.replaceChildren(); let was = 0;
+  for (const n of [...some].sort((a, b) => a - b)) {
+    if (n > was + 1) add(box, 'span', { textContent: '…' });
+    const b = add(box, 'button', { textContent: num(n) }); b.setAttribute('aria-label', `Page ${n}`); if (n === leaf) b.setAttribute('aria-current', 'page'); b.onclick = () => go(n); was = n;
+  }
+  $('back').disabled = leaf === 1; $('on').disabled = leaf === all; $('leaf').max = all; $('leaf').placeholder = `1 to ${num(all)}`; $('leaf').value = '';
+}
+$('back').onclick = () => go(leaf - 1); $('on').onclick = () => go(leaf + 1);
+$('jump').onsubmit = (e) => { e.preventDefault(); if ($('leaf').value) go(+$('leaf').value); $('leaf').blur(); };
+addEventListener('keydown', (e) => { if (e.target.closest('input, select, textarea') || big.open || e.metaKey || e.ctrlKey || e.altKey || $('leafs').hidden) return; if (e.key === 'ArrowRight' && leaf < last()) go(leaf + 1); if (e.key === 'ArrowLeft' && leaf > 1) go(leaf - 1); });
 /* small pictures: many maps in one view, the rest of a card after a press on it */
 const tiny = (on) => { document.body.classList.toggle('tiny', on); $('tiny').setAttribute('aria-pressed', String(on)); };
 try { tiny(localStorage.getItem('tiny') === '1'); } catch { /* no storage */ }
-$('tiny').onclick = () => { const on = !document.body.classList.contains('tiny'); tiny(on); try { localStorage.setItem('tiny', on ? '1' : ''); } catch { /* no storage */ } onward(); };
+$('tiny').onclick = () => { const first = (leaf - 1) * size(); tiny(!document.body.classList.contains('tiny')); try { localStorage.setItem('tiny', document.body.classList.contains('tiny') ? '1' : ''); } catch { /* no storage */ } go(Math.floor(first / size()) + 1, true); };
 Object.keys(PARTS).forEach((k, j) => { const l = add($('weights'), 'label', { textContent: PARTS[k][0] }), r = add(l, 'input', { type: 'range', min: 0, max: 50, value: weight[j], id: `w-${k}` }); r.disabled = true; r.onchange = () => { weight[j] = +r.value; find(); }; });
 
 /* the first screen, then everything else behind it */
@@ -409,7 +422,7 @@ take(await (await fetch('data/front.json')).json());
 const N_ALL = D.total;
 $('count').textContent = `${num(N_ALL)} maps, drawn tile by tile. Search by name, author, number or an idea in plain words. Click a picture to see the map large, with wires and match numbers. Play now opens it in Rolling flags, against bots.`;
 list = [...D.n.keys()];
-if (location.hash.length > 1) { count(); $('next').hidden = true; } else draw(0);   // a search sent as a link shows its own maps, not the start ones first
+if (location.hash.length > 1) { count(); $('leafs').hidden = true; } else draw(0);   // a search sent as a link shows its own maps, not the start ones first
 document.body.dataset.first = '1';
 try {
   const get = async (f) => { const r = await fetch(f); if (!r.ok) throw new Error(r.status); return r.json(); };
