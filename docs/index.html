@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Map finder</title>
+<meta name="description" content="Find a map of the classic flag game by how it plays: tight or open, small or large, with or without boosts.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M9 28V4l16 6-16 6' fill='%23f2b84b' stroke='%23f2b84b' stroke-width='3'/%3E%3C/svg%3E">
+<meta name="open-in-editor" content="https://classic-map-editor.pages.dev/#f=">
+<link rel="stylesheet" href="page.css">
+<main>
+  <header><h1>Map finder</h1><p id="count">Reading the index.</p></header>
+  <input type="search" id="q" disabled autocomplete="off" aria-label="Search by name, maker, number or an idea" placeholder="Name, maker, number or an idea">
+  <p class="small try">Try: <a href="#" data-q="small neutral flag map with portals and no spikes">small neutral flag map with portals and no spikes</a> · <a href="#" data-q="long lanes, boosts behind the base">long lanes, boosts behind the base</a> · <a href="#" data-q="like Pilot">like Pilot</a></p>
+  <div class="moods" id="moods"></div>
+  <details id="exact" hidden>
+    <summary>Choose exactly</summary>
+    <div id="sliders"></div>
+    <div class="foot"><p id="tally" role="status"></p><button id="see">Show them</button><button id="clear">Clear all</button></div>
+  </details>
+  <div id="chips" aria-live="polite"></div>
+  <div id="by" hidden><h2 id="whose"></h2><button id="all">All maps</button></div>
+  <div class="bar"><p id="found" role="status"></p><label>Sort <select id="sort" disabled></select></label><button id="way" hidden></button><label>Textures <select id="pack"></select></label></div>
+  <div id="one" hidden></div>
+  <div class="cards" id="cards"></div>
+  <p class="mid"><button id="next" class="main">Twelve more</button></p>
+  <section>
+    <h2>What makes a map good for you?</h2>
+    <p>The order above comes from a simple score. Move a bar, and the order changes at once.</p>
+    <div class="weights" id="weights"></div>
+    <p class="small">The score knows an arena from an empty box, and little more. It did not agree with what players like. <a href="https://github.com/OpenTagGames/map-finder/blob/main/QUALITY.md">How it is made and where it fails</a>.</p>
+  </section>
+  <footer class="small">The maps belong to their makers. The pictures are drawn here from each map's tiles, with our own textures. Each card leads to the map's own page on <a href="https://fortunatemaps.herokuapp.com">Fortunate Maps</a>. The match numbers are our sums over about 200,000 matches collected by <a href="https://tagpro.eu">TagPro Analytics</a>, without any player's name. <a href="https://github.com/OpenTagGames/map-finder">Index, lists and tools</a>. An unofficial fan project.</footer>
+</main>
+<dialog id="big" aria-labelledby="title">
+  <div class="top"><h2 id="title"></h2><div class="keys"><button id="out" aria-label="Zoom out">−</button><button id="in" aria-label="Zoom in">+</button><button id="fit">Whole map</button><button id="wires" aria-pressed="true">Wires</button><button id="pops" aria-pressed="true" hidden>Where players pop</button><button id="close" class="main">Close</button></div></div>
+  <canvas id="field"></canvas>
+  <div id="words" class="small"></div>
+</dialog>
+<script type="module" src="page.js"></script>
+</html>

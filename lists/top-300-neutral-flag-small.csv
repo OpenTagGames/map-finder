@@ -1,0 +1,301 @@
+number,name,link,score,width,height,floor,symmetry,flag_steps,narrowest,boosts,bombs,spikes,powerups,gates,buttons,portals,team_tiles,gravity
+87909,FETTI,https://fortunatemaps.herokuapp.com/map/87909,89,35,43,883,half turn,20,9,12,4,2,2,0,0,8,28,0
+88841,Branch,https://fortunatemaps.herokuapp.com/map/88841,90,47,35,927,half turn,20,9,12,6,2,2,0,2,4,52,0
+99833,Warble,https://fortunatemaps.herokuapp.com/map/99833,95,51,33,971,half turn,17,9,12,4,0,2,0,2,14,74,0
+32147,Cannon Ball v6,https://fortunatemaps.herokuapp.com/map/32147,94,57,41,926,left and right,19,8,11,5,4,2,14,4,8,44,0
+32148,Cannon Ball v5,https://fortunatemaps.herokuapp.com/map/32148,94,57,41,926,left and right,19,8,11,5,4,2,14,4,8,44,0
+53232,Huke,https://fortunatemaps.herokuapp.com/map/53232,89,41,41,903,half turn,21,9,10,4,2,2,10,2,16,56,0
+88988,Branch,https://fortunatemaps.herokuapp.com/map/88988,92,47,35,919,half turn,20,8,12,6,2,2,0,2,2,78,0
+88844,Branch,https://fortunatemaps.herokuapp.com/map/88844,89,49,35,957,half turn,20,9,12,2,2,2,2,8,8,48,0
+80343,DumbBell,https://fortunatemaps.herokuapp.com/map/80343,94,55,43,943,half turn,21,9,16,2,2,2,6,4,10,20,0
+88840,Branch,https://fortunatemaps.herokuapp.com/map/88840,90,47,35,925,half turn,20,9,10,6,2,2,0,2,4,64,0
+79589,Abbey,https://fortunatemaps.herokuapp.com/map/79589,96,51,36,969,left and right,17,9,10,4,0,2,4,4,18,90,0
+31840,Neuromancer,https://fortunatemaps.herokuapp.com/map/31840,92,65,31,922,left and right,23,10,12,5,3,2,27,4,6,88,0
+81505,Son of Ricochet,https://fortunatemaps.herokuapp.com/map/81505,95,53,35,972,half turn,15,9,18,3,2,2,4,4,14,20,0
+88842,Branch,https://fortunatemaps.herokuapp.com/map/88842,91,49,35,949,half turn,20,8,10,6,2,2,2,4,8,52,0
+31846,Neuromancer,https://fortunatemaps.herokuapp.com/map/31846,91,65,31,927,left and right,23,10,12,5,3,2,25,4,6,86,0
+81500,Son of Ricochet,https://fortunatemaps.herokuapp.com/map/81500,95,53,35,972,half turn,15,10,18,4,2,2,4,4,14,18,0
+81501,Son of Ricochet,https://fortunatemaps.herokuapp.com/map/81501,95,53,35,972,half turn,15,10,18,4,2,2,4,4,14,20,0
+81502,Son of Ricochet,https://fortunatemaps.herokuapp.com/map/81502,95,53,35,971,half turn,15,10,18,4,2,2,4,4,14,20,0
+73308,Cosmosis,https://fortunatemaps.herokuapp.com/map/73308,90,31,51,955,half turn,14,9,14,4,4,2,0,2,10,54,0
+25510,Nosferatu,https://fortunatemaps.herokuapp.com/map/25510,91,61,21,945,left and right,22,11,12,3,3,2,8,4,8,140,0
+24867,Nosferatu,https://fortunatemaps.herokuapp.com/map/24867,91,61,21,939,left and right,22,11,12,3,3,2,8,4,8,140,0
+73307,Blorb,https://fortunatemaps.herokuapp.com/map/73307,89,51,31,951,half turn,14,9,12,4,4,2,0,0,10,52,0
+32120,Cannon Ball v5,https://fortunatemaps.herokuapp.com/map/32120,93,53,40,842,left and right,19,8,15,5,2,2,17,7,12,44,0
+73306,Blorb,https://fortunatemaps.herokuapp.com/map/73306,89,51,31,953,half turn,14,9,12,4,4,2,0,0,4,54,0
+52950,look at,https://fortunatemaps.herokuapp.com/map/52950,88,43,41,963,half turn,20,9,12,2,2,2,14,4,12,72,0
+78211,Synkero,https://fortunatemaps.herokuapp.com/map/78211,92,53,33,925,half turn,20,8,12,4,0,2,6,2,10,50,0
+30297,Funsies,https://fortunatemaps.herokuapp.com/map/30297,93,57,25,927,left and right,21,10,10,4,7,2,32,4,6,60,0
+67407,iridesce,https://fortunatemaps.herokuapp.com/map/67407,97,53,25,972,left and right,14,9,8,4,7,2,10,2,6,79,0
+99028,Utopia I,https://fortunatemaps.herokuapp.com/map/99028,90,53,33,947,half turn,22,9,12,4,0,2,4,2,8,170,0
+99029,Utopia I,https://fortunatemaps.herokuapp.com/map/99029,90,53,33,947,half turn,22,9,12,4,0,2,4,2,8,172,0
+32121,Cannon Ball v5,https://fortunatemaps.herokuapp.com/map/32121,93,53,40,844,left and right,19,8,15,5,2,2,21,5,12,44,0
+27113,Nosferatu,https://fortunatemaps.herokuapp.com/map/27113,91,61,21,924,left and right,22,10,10,3,3,2,8,4,8,144,0
+32126,Cannon Ball v5,https://fortunatemaps.herokuapp.com/map/32126,92,53,40,838,left and right,19,8,15,4,4,2,17,8,4,44,0
+81563,Tomaco,https://fortunatemaps.herokuapp.com/map/81563,91,55,33,931,left and right,21,7,11,3,3,2,3,7,15,44,0
+81566,Jay's Jukehouse,https://fortunatemaps.herokuapp.com/map/81566,91,53,31,943,left and right,21,7,11,3,3,2,3,7,17,42,0
+54732,Deimos,https://fortunatemaps.herokuapp.com/map/54732,90,49,35,931,half turn,16,11,12,4,4,2,18,4,10,42,0
+31839,Neuromancer,https://fortunatemaps.herokuapp.com/map/31839,93,65,31,916,left and right,23,10,12,5,6,2,26,4,6,90,0
+54694,Gong,https://fortunatemaps.herokuapp.com/map/54694,90,49,35,927,half turn,16,11,12,4,4,2,18,4,10,42,0
+66050,Rickety,https://fortunatemaps.herokuapp.com/map/66050,94,55,31,953,half turn,15,10,10,4,6,2,10,4,10,46,0
+77158,Rebound,https://fortunatemaps.herokuapp.com/map/77158,90,51,37,867,half turn,18,9,12,4,0,2,0,4,10,62,0
+78210,Synkero,https://fortunatemaps.herokuapp.com/map/78210,91,53,33,925,half turn,18,8,12,4,0,2,2,2,8,54,0
+32129,Cannon Ball v5,https://fortunatemaps.herokuapp.com/map/32129,91,55,40,837,left and right,19,8,13,5,4,2,17,10,8,44,0
+77157,Rebound,https://fortunatemaps.herokuapp.com/map/77157,91,51,37,915,half turn,18,10,12,4,0,2,0,4,8,62,0
+81565,Tomaco,https://fortunatemaps.herokuapp.com/map/81565,90,53,31,949,left and right,21,7,11,3,3,2,3,7,17,42,0
+81564,Tomaco,https://fortunatemaps.herokuapp.com/map/81564,90,53,31,943,left and right,21,7,11,3,3,2,3,7,15,44,0
+49289,Wip in progress with less progress,https://fortunatemaps.herokuapp.com/map/49289,93,37,39,921,half turn,20,9,12,2,0,2,16,2,12,40,0
+79650,Cathedral,https://fortunatemaps.herokuapp.com/map/79650,94,49,30,954,left and right,20,10,12,0,1,1,24,4,12,75,0
+79654,Cathedral,https://fortunatemaps.herokuapp.com/map/79654,94,49,30,958,left and right,20,10,12,0,1,1,24,4,17,75,0
+58323,Spin Cycle,https://fortunatemaps.herokuapp.com/map/58323,90,51,45,921,half turn,28,9,12,4,6,2,22,6,10,56,0
+67401,iridesce,https://fortunatemaps.herokuapp.com/map/67401,96,53,25,964,left and right,14,9,8,4,7,2,10,2,6,79,0
+32205,Gazebo,https://fortunatemaps.herokuapp.com/map/32205,91,51,39,963,half turn,22,8,6,4,2,2,26,6,4,50,0
+56440,Santeria,https://fortunatemaps.herokuapp.com/map/56440,95,57,33,971,half turn,20,6,10,2,2,2,8,2,16,74,0
+27112,Nosferatu,https://fortunatemaps.herokuapp.com/map/27112,91,61,21,924,left and right,22,10,10,3,5,2,8,4,8,144,0
+27903,Fists of Fury,https://fortunatemaps.herokuapp.com/map/27903,96,59,47,951,half turn,25,10,8,4,4,2,48,4,4,28,0
+318,Smiley v2,https://fortunatemaps.herokuapp.com/map/318,91,43,31,874,left and right,19,9,6,3,2,2,18,3,0,38,0
+99026,Utopia I,https://fortunatemaps.herokuapp.com/map/99026,91,53,33,945,half turn,22,9,12,6,0,2,4,2,6,168,0
+67113,iridesce,https://fortunatemaps.herokuapp.com/map/67113,96,51,25,932,left and right,14,9,8,4,7,2,10,2,10,89,0
+332,Smiley,https://fortunatemaps.herokuapp.com/map/332,91,43,37,859,left and right,19,9,6,3,2,2,18,3,4,38,0
+54928,Deimos,https://fortunatemaps.herokuapp.com/map/54928,89,49,35,943,half turn,16,11,12,4,4,2,18,4,10,42,0
+84487,Jennifer,https://fortunatemaps.herokuapp.com/map/84487,89,53,28,925,left and right,20,10,7,4,2,2,4,2,10,68,0
+79648,Cathedral,https://fortunatemaps.herokuapp.com/map/79648,93,49,30,938,left and right,20,10,12,0,1,1,24,4,12,63,0
+87429,Swedish Sweet Yeasted,https://fortunatemaps.herokuapp.com/map/87429,94,49,39,963,half turn,25,8,10,6,4,2,0,2,6,30,0
+52930,look at,https://fortunatemaps.herokuapp.com/map/52930,88,43,41,963,half turn,20,9,10,2,2,2,24,6,12,72,0
+79647,Cathedral,https://fortunatemaps.herokuapp.com/map/79647,93,49,30,936,left and right,20,10,12,0,1,1,24,4,13,63,0
+81497,Son of Ricochet,https://fortunatemaps.herokuapp.com/map/81497,91,49,35,915,half turn,15,10,18,4,2,2,4,4,14,18,0
+84486,Jennifer,https://fortunatemaps.herokuapp.com/map/84486,89,53,28,925,left and right,20,10,7,4,2,2,4,2,10,68,0
+29926,Levitate,https://fortunatemaps.herokuapp.com/map/29926,90,47,37,969,half turn,20,10,12,2,8,2,26,4,16,78,0
+88839,Branch,https://fortunatemaps.herokuapp.com/map/88839,89,45,35,859,half turn,19,8,10,6,2,2,0,2,4,64,0
+397,Smiley,https://fortunatemaps.herokuapp.com/map/397,91,43,37,853,left and right,19,9,6,3,2,2,18,3,4,38,0
+88496,,https://fortunatemaps.herokuapp.com/map/88496,95,51,81,955,half turn,17,7,14,4,0,2,0,2,6,34,0
+79568,Abbey,https://fortunatemaps.herokuapp.com/map/79568,94,51,36,961,left and right,16,9,8,4,0,2,6,4,18,120,0
+99672,Witch King,https://fortunatemaps.herokuapp.com/map/99672,88,45,33,907,half turn,15,9,12,4,6,2,2,4,12,24,0
+53878,Fuke,https://fortunatemaps.herokuapp.com/map/53878,88,39,41,939,half turn,21,10,12,2,2,2,8,2,14,70,0
+78175,Synkero,https://fortunatemaps.herokuapp.com/map/78175,92,53,33,939,half turn,17,10,10,4,0,2,4,2,10,50,0
+81496,Son of Ricochet,https://fortunatemaps.herokuapp.com/map/81496,91,49,35,915,half turn,15,10,18,4,2,2,4,4,14,18,0
+79570,Abbey,https://fortunatemaps.herokuapp.com/map/79570,94,51,36,961,left and right,16,9,8,4,0,2,6,4,18,90,0
+320,Smiley v3,https://fortunatemaps.herokuapp.com/map/320,91,43,37,860,left and right,19,9,6,3,3,2,18,3,0,38,0
+15465,Hey aty,https://fortunatemaps.herokuapp.com/map/15465,94,53,49,887,half turn,23,10,12,2,6,2,12,0,12,44,0
+17549,Prong,https://fortunatemaps.herokuapp.com/map/17549,93,45,39,965,half turn,25,8,8,4,6,2,16,0,18,80,0
+49453,Bish Knuckles (cnubbed),https://fortunatemaps.herokuapp.com/map/49453,94,51,31,963,left and right,24,8,8,4,3,1,18,5,16,30,0
+49124,Wip in progress,https://fortunatemaps.herokuapp.com/map/49124,92,45,37,855,half turn,19,9,12,2,0,2,16,2,9,40,0
+78212,Synkero,https://fortunatemaps.herokuapp.com/map/78212,90,53,33,951,half turn,16,10,12,4,0,2,0,0,14,60,0
+32868,Sock,https://fortunatemaps.herokuapp.com/map/32868,89,53,33,896,left and right,23,12,12,4,2,2,8,0,8,26,0
+56606,Nosferatu,https://fortunatemaps.herokuapp.com/map/56606,90,61,21,926,left and right,22,11,10,3,3,2,8,4,8,144,0
+85061,Carrigaline,https://fortunatemaps.herokuapp.com/map/85061,90,43,43,947,half turn,22,9,12,6,0,2,2,2,6,22,0
+74853,Convoy (no-spike remix),https://fortunatemaps.herokuapp.com/map/74853,90,57,25,919,half turn,21,10,8,4,6,2,24,4,6,74,0
+10338,Finland,https://fortunatemaps.herokuapp.com/map/10338,94,51,33,951,half turn,21,10,6,2,2,2,14,4,8,124,0
+10339,Finland,https://fortunatemaps.herokuapp.com/map/10339,94,51,33,951,half turn,21,10,6,2,2,2,14,4,8,124,0
+43953,,https://fortunatemaps.herokuapp.com/map/43953,92,59,33,967,half turn,21,7,6,4,4,2,10,4,18,112,0
+62454,Ubu,https://fortunatemaps.herokuapp.com/map/62454,88,55,39,887,half turn,13,8,12,4,2,2,8,4,12,38,0
+68834,Fresh Nut Crucifix,https://fortunatemaps.herokuapp.com/map/68834,90,53,39,957,half turn,17,9,12,2,0,2,8,4,10,40,0
+24248,Untitled,https://fortunatemaps.herokuapp.com/map/24248,87,53,32,916,left and right,22,8,12,4,4,2,20,2,4,38,0
+88365,Snowflake,https://fortunatemaps.herokuapp.com/map/88365,91,53,30,933,left and right,19,9,16,3,0,2,0,0,17,27,0
+81473,Son of Ricochet,https://fortunatemaps.herokuapp.com/map/81473,89,47,31,907,half turn,17,8,10,2,2,2,4,4,18,20,0
+39482,okay people you have been thinking of this the wrong way,https://fortunatemaps.herokuapp.com/map/39482,90,53,33,955,half turn,22,10,10,2,4,2,36,6,6,0,0
+88608,Diamente,https://fortunatemaps.herokuapp.com/map/88608,91,37,45,921,half turn,19,9,14,2,0,2,0,2,12,24,0
+88487,,https://fortunatemaps.herokuapp.com/map/88487,94,51,65,957,half turn,17,7,14,4,0,2,0,2,8,28,0
+84424,Prius Lockbox,https://fortunatemaps.herokuapp.com/map/84424,90,57,25,943,left and right,16,9,12,2,5,1,8,6,10,80,0
+27111,Nosferatu,https://fortunatemaps.herokuapp.com/map/27111,91,61,21,926,left and right,22,10,10,3,3,1,8,4,8,140,0
+66450,fishnet carousel,https://fortunatemaps.herokuapp.com/map/66450,93,49,41,967,half turn,23,10,12,6,0,2,12,2,4,62,0
+33189,Four Way,https://fortunatemaps.herokuapp.com/map/33189,88,53,33,853,half turn,23,10,16,4,2,2,14,0,8,28,0
+11860,Agni Kai,https://fortunatemaps.herokuapp.com/map/11860,92,35,29,943,half turn,17,7,6,4,2,2,6,0,8,21,0
+84454,Prius Lockbox,https://fortunatemaps.herokuapp.com/map/84454,90,57,25,941,left and right,16,9,12,2,5,1,8,6,10,80,0
+85404,Fruit & Nut,https://fortunatemaps.herokuapp.com/map/85404,93,39,41,963,half turn,21,7,10,4,0,2,0,2,10,32,0
+80400,Command Center Naked,https://fortunatemaps.herokuapp.com/map/80400,96,37,39,971,half turn,19,8,8,2,0,2,0,4,6,78,0
+44322,El Barto,https://fortunatemaps.herokuapp.com/map/44322,89,55,37,955,half turn,21,7,8,4,2,2,10,2,18,102,0
+65560,fishnet carousel,https://fortunatemaps.herokuapp.com/map/65560,91,43,45,905,half turn,22,9,12,6,0,2,12,6,4,80,0
+81464,Son of Ricochet,https://fortunatemaps.herokuapp.com/map/81464,87,47,31,939,half turn,18,8,14,4,4,2,4,4,14,0,0
+99660,Witch King,https://fortunatemaps.herokuapp.com/map/99660,87,45,33,923,half turn,15,9,12,4,6,2,2,4,12,24,0
+83835,chicharron,https://fortunatemaps.herokuapp.com/map/83835,88,49,31,881,half turn,15,9,12,2,4,2,14,6,26,40,0
+87444,Rosca de Reyes,https://fortunatemaps.herokuapp.com/map/87444,91,45,39,943,half turn,25,8,10,6,4,2,0,2,6,30,0
+9460,Bumblefunk,https://fortunatemaps.herokuapp.com/map/9460,94,49,33,879,left and right,22,8,14,4,8,2,40,10,24,68,0
+99659,Witch King,https://fortunatemaps.herokuapp.com/map/99659,87,45,33,925,half turn,15,9,12,4,6,2,2,4,12,22,0
+79571,Abbey,https://fortunatemaps.herokuapp.com/map/79571,95,51,36,961,left and right,16,10,8,4,0,2,6,4,18,90,0
+87430,Rosca de Reyes,https://fortunatemaps.herokuapp.com/map/87430,91,45,39,943,half turn,25,8,10,6,4,2,0,2,6,30,0
+46899,Butt :3,https://fortunatemaps.herokuapp.com/map/46899,90,45,41,843,half turn,25,10,16,4,2,2,12,2,10,34,0
+32858,Sock,https://fortunatemaps.herokuapp.com/map/32858,87,53,33,811,left and right,23,10,12,5,2,2,8,0,8,28,0
+53184,Heart Attack,https://fortunatemaps.herokuapp.com/map/53184,89,45,39,859,left and right,22,10,15,5,4,2,14,6,0,30,0
+9461,Bumblefunk,https://fortunatemaps.herokuapp.com/map/9461,94,49,33,877,left and right,22,8,14,4,8,2,40,10,24,68,0
+79573,Abbey,https://fortunatemaps.herokuapp.com/map/79573,95,51,36,967,left and right,16,10,8,4,0,2,6,4,18,90,0
+79576,Abbey,https://fortunatemaps.herokuapp.com/map/79576,95,51,36,971,left and right,16,10,8,4,0,2,6,4,14,90,0
+79577,Abbey,https://fortunatemaps.herokuapp.com/map/79577,95,51,36,971,left and right,16,10,8,4,0,2,6,4,18,90,0
+79572,Abbey,https://fortunatemaps.herokuapp.com/map/79572,95,51,36,965,left and right,16,10,8,4,0,2,6,4,18,90,0
+60647,Tired of Hecks,https://fortunatemaps.herokuapp.com/map/60647,90,53,30,964,left and right,19,11,9,6,4,2,14,5,4,52,0
+27014,Sombra,https://fortunatemaps.herokuapp.com/map/27014,89,49,29,907,half turn,20,8,8,2,2,2,6,4,10,28,0
+99118,F7,https://fortunatemaps.herokuapp.com/map/99118,90,53,29,959,half turn,16,8,14,4,0,2,6,4,12,59,0
+30739,Hatch,https://fortunatemaps.herokuapp.com/map/30739,86,55,35,971,half turn,22,9,12,4,6,2,12,2,0,36,0
+44318,El Barto,https://fortunatemaps.herokuapp.com/map/44318,89,55,37,957,half turn,21,7,8,4,2,2,12,2,18,102,0
+85650,Membrane,https://fortunatemaps.herokuapp.com/map/85650,90,43,39,877,half turn,15,8,18,4,2,2,8,4,16,58,0
+45069,Lump of coal,https://fortunatemaps.herokuapp.com/map/45069,89,51,28,964,left and right,24,9,8,4,5,2,6,0,6,54,0
+79575,Abbey,https://fortunatemaps.herokuapp.com/map/79575,95,51,36,967,left and right,16,10,8,4,0,2,6,4,18,90,0
+47705,Neo Wax Bloom,https://fortunatemaps.herokuapp.com/map/47705,86,53,31,911,half turn,14,9,12,4,2,2,6,4,10,54,0
+56413,Santeria,https://fortunatemaps.herokuapp.com/map/56413,95,57,33,947,half turn,20,6,8,2,2,2,8,2,16,82,0
+32411,Gazebo,https://fortunatemaps.herokuapp.com/map/32411,91,51,39,969,half turn,22,8,6,6,2,2,26,6,4,54,0
+43961,,https://fortunatemaps.herokuapp.com/map/43961,91,55,37,971,half turn,21,7,6,4,4,2,10,4,18,108,0
+84229,Cloud 2024,https://fortunatemaps.herokuapp.com/map/84229,89,49,30,889,left and right,20,9,11,4,10,1,4,3,10,30,0
+62662,Ubu,https://fortunatemaps.herokuapp.com/map/62662,89,55,39,895,half turn,13,8,16,4,2,2,8,4,8,38,0
+82367,Blorb,https://fortunatemaps.herokuapp.com/map/82367,89,51,31,955,half turn,14,9,12,4,0,2,2,2,4,60,0
+90560,Bamble,https://fortunatemaps.herokuapp.com/map/90560,93,53,29,849,half turn,19,7,10,2,2,2,4,4,12,72,0
+32403,Gazebo,https://fortunatemaps.herokuapp.com/map/32403,91,51,39,971,half turn,22,8,6,6,2,2,26,6,4,50,0
+84202,Cloud 2024,https://fortunatemaps.herokuapp.com/map/84202,89,49,30,878,left and right,20,9,11,4,10,1,4,3,10,30,0
+55177,Guambadnya,https://fortunatemaps.herokuapp.com/map/55177,93,53,37,943,half turn,28,10,12,4,0,2,8,6,12,38,0
+82855,Cloud 24,https://fortunatemaps.herokuapp.com/map/82855,91,49,32,970,left and right,19,9,10,2,10,1,6,3,10,34,0
+84193,Wamble NFC,https://fortunatemaps.herokuapp.com/map/84193,93,53,29,849,half turn,19,8,8,2,2,2,4,4,14,100,0
+73947,Cloud 22,https://fortunatemaps.herokuapp.com/map/73947,91,49,32,970,left and right,19,9,10,2,10,1,6,3,10,34,0
+90654,Wamble 2,https://fortunatemaps.herokuapp.com/map/90654,93,53,29,849,half turn,19,7,10,2,2,2,4,4,12,72,0
+67001,Fresh Nut Crucifix,https://fortunatemaps.herokuapp.com/map/67001,89,53,39,955,half turn,17,9,12,2,0,2,8,4,10,40,0
+9472,Bumblefunk,https://fortunatemaps.herokuapp.com/map/9472,94,49,33,871,left and right,21,9,10,2,6,2,38,10,24,72,0
+32181,Gazebo,https://fortunatemaps.herokuapp.com/map/32181,91,51,35,961,half turn,22,8,6,6,2,2,26,8,1,48,0
+29365,work in progress,https://fortunatemaps.herokuapp.com/map/29365,92,51,33,789,half turn,20,9,10,4,0,2,16,8,10,84,0
+32243,Gazebo,https://fortunatemaps.herokuapp.com/map/32243,91,51,39,963,half turn,22,8,6,6,2,2,26,6,4,48,0
+75299,fishnet carousel 2023,https://fortunatemaps.herokuapp.com/map/75299,91,49,41,971,half turn,23,10,12,6,0,2,8,2,6,58,0
+81562,Tomaco,https://fortunatemaps.herokuapp.com/map/81562,90,55,33,925,left and right,21,7,11,4,0,2,3,3,15,44,0
+49448,Bish Knuckles (cnubbed),https://fortunatemaps.herokuapp.com/map/49448,95,51,30,959,left and right,24,7,8,4,3,1,18,5,16,0,0
+26994,Sombra,https://fortunatemaps.herokuapp.com/map/26994,89,49,29,905,half turn,19,8,8,2,4,2,4,4,8,32,0
+58318,SoupBowl,https://fortunatemaps.herokuapp.com/map/58318,89,51,45,893,half turn,28,9,12,2,4,2,20,4,10,60,0
+26925,Sombra,https://fortunatemaps.herokuapp.com/map/26925,88,49,29,859,half turn,20,8,10,2,4,2,4,2,8,28,0
+40926,Alcatraz,https://fortunatemaps.herokuapp.com/map/40926,88,49,37,933,half turn,14,9,8,4,2,2,14,6,6,42,0
+84664,Coffin Dance,https://fortunatemaps.herokuapp.com/map/84664,87,56,31,898,half turn,18,10,8,4,2,2,4,2,4,60,0
+33289,Whirlpool v1,https://fortunatemaps.herokuapp.com/map/33289,91,45,37,889,half turn,21,8,10,0,2,2,12,10,8,42,0
+83899,chicharron,https://fortunatemaps.herokuapp.com/map/83899,88,49,31,895,half turn,15,9,12,4,0,2,6,6,14,40,0
+72904,Snack_1,https://fortunatemaps.herokuapp.com/map/72904,88,45,33,865,half turn,21,7,12,4,8,2,10,0,4,24,0
+29276,Mar,https://fortunatemaps.herokuapp.com/map/29276,91,51,30,908,left and right,22,10,16,3,3,1,15,3,6,26,0
+8001,Lemon,https://fortunatemaps.herokuapp.com/map/8001,89,47,31,783,half turn,23,10,12,4,6,2,48,4,0,64,0
+81552,,https://fortunatemaps.herokuapp.com/map/81552,90,55,33,969,left and right,21,7,11,4,0,2,3,3,15,52,0
+84663,Evoision,https://fortunatemaps.herokuapp.com/map/84663,88,53,25,809,left and right,16,9,15,4,2,1,2,2,8,26,0
+37268,Cosmic,https://fortunatemaps.herokuapp.com/map/37268,92,51,41,937,half turn,24,6,12,4,8,2,22,4,4,66,0
+37269,Cosmic,https://fortunatemaps.herokuapp.com/map/37269,92,51,41,937,half turn,24,6,12,4,8,2,28,4,4,66,0
+33290,Whirlpool v1,https://fortunatemaps.herokuapp.com/map/33290,91,45,37,889,half turn,21,8,10,0,2,2,16,10,8,42,0
+82153,Colada,https://fortunatemaps.herokuapp.com/map/82153,89,33,39,905,top and bottom,19,9,8,5,0,2,12,3,12,34,0
+82154,Colada,https://fortunatemaps.herokuapp.com/map/82154,89,33,39,905,top and bottom,19,9,8,5,0,2,12,3,12,34,0
+98240,Pardalis,https://fortunatemaps.herokuapp.com/map/98240,90,53,33,965,half turn,18,9,12,4,0,0,4,2,8,30,0
+45067,Lump of coal,https://fortunatemaps.herokuapp.com/map/45067,88,59,36,966,left and right,24,9,8,4,5,2,6,0,6,54,0
+98975,Utopia I,https://fortunatemaps.herokuapp.com/map/98975,87,53,31,921,half turn,22,9,12,4,0,2,4,2,6,156,0
+52672,Cosmic 2,https://fortunatemaps.herokuapp.com/map/52672,92,51,41,927,half turn,24,6,12,4,8,2,26,4,4,82,0
+46886,Butt :3,https://fortunatemaps.herokuapp.com/map/46886,90,45,41,845,half turn,25,10,16,4,4,2,12,2,10,24,0
+63868,Wamble,https://fortunatemaps.herokuapp.com/map/63868,93,53,29,861,half turn,19,7,8,2,2,2,12,4,18,104,0
+53182,Heart Attack,https://fortunatemaps.herokuapp.com/map/53182,88,45,39,869,left and right,20,12,12,5,4,2,22,6,0,48,0
+43963,,https://fortunatemaps.herokuapp.com/map/43963,90,55,37,933,half turn,21,7,6,4,4,2,10,2,18,104,0
+52654,Cosmic,https://fortunatemaps.herokuapp.com/map/52654,92,51,41,925,half turn,24,6,12,4,8,2,26,4,4,74,0
+52656,Cosmic 2,https://fortunatemaps.herokuapp.com/map/52656,92,51,41,925,half turn,24,6,12,4,8,2,26,4,4,82,0
+55557,Honey Badger,https://fortunatemaps.herokuapp.com/map/55557,85,53,26,766,left and right,18,8,11,4,3,2,12,4,4,40,0
+81461,Son of Ricochet,https://fortunatemaps.herokuapp.com/map/81461,88,47,31,915,half turn,18,7,16,4,4,2,4,4,12,0,0
+90537,Bamble,https://fortunatemaps.herokuapp.com/map/90537,94,53,29,855,half turn,19,7,8,2,2,2,10,4,14,72,0
+27204,Sombra,https://fortunatemaps.herokuapp.com/map/27204,88,49,29,903,half turn,20,8,8,2,2,2,4,4,8,28,0
+85069,Killarney,https://fortunatemaps.herokuapp.com/map/85069,88,41,47,913,half turn,22,9,12,6,0,2,0,0,6,44,0
+28235,X Map,https://fortunatemaps.herokuapp.com/map/28235,90,59,59,934,left and right,23,7,10,4,8,2,13,3,6,0,0
+78141,Gold Rush,https://fortunatemaps.herokuapp.com/map/78141,88,29,47,885,half turn,22,10,12,4,0,2,24,6,10,62,0
+43993,El Barto,https://fortunatemaps.herokuapp.com/map/43993,90,55,37,935,half turn,21,7,6,4,4,2,10,2,18,104,0
+44256,El Barto,https://fortunatemaps.herokuapp.com/map/44256,90,55,37,935,half turn,21,7,6,4,4,2,10,2,18,102,0
+99677,Witch King,https://fortunatemaps.herokuapp.com/map/99677,88,45,33,933,half turn,15,9,16,6,2,2,2,4,12,30,0
+29088,Mar,https://fortunatemaps.herokuapp.com/map/29088,91,51,29,908,left and right,23,8,16,3,3,1,15,3,6,44,0
+99961,Crystal Wing,https://fortunatemaps.herokuapp.com/map/99961,87,49,29,905,half turn,19,10,12,2,6,2,4,6,16,54,0
+45076,Lump of coal,https://fortunatemaps.herokuapp.com/map/45076,88,51,28,946,left and right,24,9,8,4,5,2,6,0,6,58,0
+29021,wen u steal from a better map,https://fortunatemaps.herokuapp.com/map/29021,91,51,29,902,left and right,23,8,16,3,3,1,15,3,6,42,0
+26922,Sombra,https://fortunatemaps.herokuapp.com/map/26922,88,49,29,865,half turn,20,8,8,2,2,2,4,2,8,32,0
+90530,Bamble,https://fortunatemaps.herokuapp.com/map/90530,94,53,29,853,half turn,19,7,8,2,2,2,10,4,14,100,0
+43959,,https://fortunatemaps.herokuapp.com/map/43959,90,55,37,945,half turn,21,7,6,4,4,2,10,2,18,108,0
+78649,Nest,https://fortunatemaps.herokuapp.com/map/78649,90,57,27,877,half turn,25,10,12,4,0,2,8,4,6,30,0
+31847,Neuromancer,https://fortunatemaps.herokuapp.com/map/31847,93,65,31,920,left and right,23,10,10,5,6,1,20,4,6,66,0
+31848,Neuromancer,https://fortunatemaps.herokuapp.com/map/31848,91,65,31,892,left and right,23,10,10,3,4,1,20,4,6,56,0
+81462,Son of Ricochet,https://fortunatemaps.herokuapp.com/map/81462,87,47,31,930,half turn,18,7,14,4,4,2,4,4,14,0,0
+82854,Convoy NFC,https://fortunatemaps.herokuapp.com/map/82854,90,57,25,925,half turn,21,10,8,4,0,2,24,4,4,40,0
+82821,Untitled,https://fortunatemaps.herokuapp.com/map/82821,89,51,31,897,half turn,20,11,14,4,0,2,4,2,10,52,0
+99144,F7,https://fortunatemaps.herokuapp.com/map/99144,91,53,29,961,half turn,16,8,14,6,0,2,6,4,12,60,0
+51079,Box Tortle,https://fortunatemaps.herokuapp.com/map/51079,87,53,35,939,half turn,13,9,12,6,2,2,8,0,8,80,0
+78048,Synkero,https://fortunatemaps.herokuapp.com/map/78048,92,53,33,937,half turn,17,10,10,6,0,2,8,4,6,64,0
+78049,Synkero,https://fortunatemaps.herokuapp.com/map/78049,92,53,33,937,half turn,17,10,10,6,0,2,4,2,6,64,0
+32047,Mapinator REMIXED,https://fortunatemaps.herokuapp.com/map/32047,87,55,35,855,half turn,20,8,14,2,4,2,20,6,4,44,0
+63471,Ruh Roh NF,https://fortunatemaps.herokuapp.com/map/63471,90,43,32,894,left and right,21,12,9,5,3,2,12,0,7,63,0
+49065,Untitled,https://fortunatemaps.herokuapp.com/map/49065,92,59,61,969,half turn,22,10,10,2,2,0,6,0,6,22,0
+49373,Star-vader,https://fortunatemaps.herokuapp.com/map/49373,86,49,53,872,left and right,24,9,13,4,2,1,19,5,7,86,0
+80990,Gold Rush Edit,https://fortunatemaps.herokuapp.com/map/80990,84,29,43,751,half turn,19,8,10,4,2,2,8,2,12,52,0
+22738,Swivel,https://fortunatemaps.herokuapp.com/map/22738,90,49,35,931,half turn,21,8,8,2,6,2,10,2,6,64,0
+83911,chicharron,https://fortunatemaps.herokuapp.com/map/83911,84,45,31,877,half turn,15,9,12,4,2,2,6,6,10,48,0
+8957,,https://fortunatemaps.herokuapp.com/map/8957,88,51,35,865,half turn,20,10,12,4,4,0,10,2,6,30,0
+33188,Four Way,https://fortunatemaps.herokuapp.com/map/33188,89,53,33,837,half turn,23,10,20,4,2,2,14,0,8,28,0
+85645,Membrane,https://fortunatemaps.herokuapp.com/map/85645,91,43,39,863,half turn,15,7,18,4,2,2,8,4,14,58,0
+83706,Two,https://fortunatemaps.herokuapp.com/map/83706,92,39,43,885,half turn,16,7,12,0,2,2,6,6,8,124,0
+40974,comoP (no mars balls),https://fortunatemaps.herokuapp.com/map/40974,89,47,35,917,left and right,21,7,13,4,0,2,10,2,8,60,0
+83694,Two,https://fortunatemaps.herokuapp.com/map/83694,92,39,45,935,half turn,17,8,10,2,0,2,8,6,8,122,0
+88719,Diamente,https://fortunatemaps.herokuapp.com/map/88719,91,39,47,865,half turn,18,8,12,2,0,2,0,2,18,24,0
+93148,Lotus,https://fortunatemaps.herokuapp.com/map/93148,90,32,41,883,top and bottom,16,9,18,4,0,2,6,4,13,50,0
+93147,Lotus,https://fortunatemaps.herokuapp.com/map/93147,90,32,41,881,top and bottom,16,9,18,4,0,2,6,4,11,50,0
+83697,Two,https://fortunatemaps.herokuapp.com/map/83697,91,39,43,887,half turn,16,7,12,0,2,2,8,6,8,128,0
+50845,Truman,https://fortunatemaps.herokuapp.com/map/50845,91,49,35,867,half turn,25,8,10,6,4,2,16,6,14,58,0
+70876,help pls,https://fortunatemaps.herokuapp.com/map/70876,90,53,31,924,left and right,17,8,10,5,1,0,10,0,10,0,0
+82591,,https://fortunatemaps.herokuapp.com/map/82591,84,29,43,745,half turn,19,8,10,4,2,2,8,2,12,58,0
+68623,Cloud,https://fortunatemaps.herokuapp.com/map/68623,91,49,32,970,left and right,19,9,8,2,10,1,10,3,6,34,0
+98862,,https://fortunatemaps.herokuapp.com/map/98862,88,47,43,863,half turn,21,8,10,4,0,2,2,2,4,26,0
+80181,"Sugar, Power",https://fortunatemaps.herokuapp.com/map/80181,91,49,35,968,half turn,16,7,14,4,4,0,8,4,20,2,0
+32743,Cloud spikeless,https://fortunatemaps.herokuapp.com/map/32743,91,49,33,964,left and right,19,9,8,2,10,1,10,3,6,32,0
+85718,Bling,https://fortunatemaps.herokuapp.com/map/85718,92,41,37,885,half turn,14,10,8,2,2,2,12,6,6,64,0
+76780,better nf map,https://fortunatemaps.herokuapp.com/map/76780,89,69,39,969,half turn,16,9,8,4,0,2,2,2,10,48,0
+80183,"Sugar, Power",https://fortunatemaps.herokuapp.com/map/80183,91,49,35,967,half turn,16,7,14,4,4,0,8,4,20,2,0
+82339,Upward and Ever Upward,https://fortunatemaps.herokuapp.com/map/82339,94,45,31,886,left and right,25,6,10,4,2,2,0,0,22,30,0
+93149,Lotus,https://fortunatemaps.herokuapp.com/map/93149,90,32,41,877,top and bottom,18,8,18,4,0,2,6,4,11,52,0
+52913,Nuke,https://fortunatemaps.herokuapp.com/map/52913,89,39,29,845,left and right,21,10,10,5,4,1,6,4,12,93,1
+7004,Untitled,https://fortunatemaps.herokuapp.com/map/7004,89,47,41,779,half turn,23,10,14,4,6,2,54,4,8,64,0
+7006,Lemon,https://fortunatemaps.herokuapp.com/map/7006,89,47,41,779,half turn,23,10,14,4,6,2,54,4,8,64,0
+85326,Kate Kearney's Cottage,https://fortunatemaps.herokuapp.com/map/85326,89,51,33,945,half turn,25,9,16,4,0,2,4,4,10,58,0
+85327,Kate Kearney's Cottage,https://fortunatemaps.herokuapp.com/map/85327,89,51,33,945,half turn,25,9,16,4,0,2,4,4,10,58,0
+88837,Snowflake,https://fortunatemaps.herokuapp.com/map/88837,90,49,31,958,left and right,21,7,14,3,0,2,0,0,18,36,0
+46233,Country v2,https://fortunatemaps.herokuapp.com/map/46233,92,46,49,944,top and bottom,28,9,6,4,7,2,14,2,4,32,0
+99270,Harlequin,https://fortunatemaps.herokuapp.com/map/99270,89,67,23,933,left and right,26,9,14,3,0,2,0,0,12,94,0
+52888,Nuke,https://fortunatemaps.herokuapp.com/map/52888,89,39,29,849,left and right,21,10,10,5,4,1,6,4,12,93,1
+14190,Rham Den Swede,https://fortunatemaps.herokuapp.com/map/14190,92,65,37,867,left and right,24,9,10,5,7,1,46,2,4,46,0
+32853,Foursome,https://fortunatemaps.herokuapp.com/map/32853,87,53,33,791,left and right,23,10,14,5,4,2,10,0,8,28,0
+32053,Cannon Ball v2,https://fortunatemaps.herokuapp.com/map/32053,90,55,35,841,half turn,20,8,14,2,8,2,22,8,12,58,0
+82338,Upward and Ever Upward,https://fortunatemaps.herokuapp.com/map/82338,94,45,31,884,left and right,25,6,10,4,2,2,0,0,22,30,0
+48693,Gimmicks? Not even once.,https://fortunatemaps.herokuapp.com/map/48693,93,51,32,954,left and right,23,8,8,6,4,1,10,5,8,46,0
+33510,Kite,https://fortunatemaps.herokuapp.com/map/33510,89,31,31,827,half turn,24,10,8,4,4,2,14,4,4,42,0
+82369,Blorb,https://fortunatemaps.herokuapp.com/map/82369,90,49,29,939,half turn,14,9,8,4,0,2,2,2,8,64,0
+46883,Butt :3,https://fortunatemaps.herokuapp.com/map/46883,92,45,41,857,half turn,25,10,18,4,6,2,18,10,10,66,0
+55173,Guambounya,https://fortunatemaps.herokuapp.com/map/55173,92,53,37,947,half turn,28,10,10,4,0,2,8,6,10,38,0
+99049,Utopia I,https://fortunatemaps.herokuapp.com/map/99049,87,53,27,843,half turn,22,8,12,4,0,2,4,2,8,172,0
+36625,Les Pays d'en Haut,https://fortunatemaps.herokuapp.com/map/36625,92,37,37,789,half turn,24,10,8,4,4,2,34,10,8,36,0
+80667,Salsa,https://fortunatemaps.herokuapp.com/map/80667,89,41,43,947,half turn,22,10,12,2,0,2,6,2,18,38,0
+85333,Kate Kearney's Cottage,https://fortunatemaps.herokuapp.com/map/85333,89,55,33,919,half turn,25,9,16,4,0,2,4,6,10,60,0
+58172,for your consideration,https://fortunatemaps.herokuapp.com/map/58172,85,63,30,774,left and right,24,8,12,5,1,2,8,2,10,18,0
+49368,Star-vader,https://fortunatemaps.herokuapp.com/map/49368,86,49,53,876,left and right,25,9,13,4,2,1,21,5,7,86,0
+62309,Ubu,https://fortunatemaps.herokuapp.com/map/62309,88,55,39,873,half turn,13,8,14,4,6,2,8,4,12,38,0
+99271,Harlequin,https://fortunatemaps.herokuapp.com/map/99271,91,67,23,929,left and right,25,8,15,3,0,2,4,2,12,92,0
+81575,Tomaco,https://fortunatemaps.herokuapp.com/map/81575,91,53,31,937,left and right,21,7,11,2,0,2,3,7,17,42,0
+36626,Les Pays d'en Haut,https://fortunatemaps.herokuapp.com/map/36626,92,37,37,787,half turn,24,10,8,4,4,2,34,10,8,32,0
+80209,"Sugar, Power",https://fortunatemaps.herokuapp.com/map/80209,92,49,35,945,half turn,16,7,12,6,2,0,2,4,20,46,0
+29010,Mar,https://fortunatemaps.herokuapp.com/map/29010,90,51,29,890,left and right,23,8,16,3,4,1,16,4,6,28,0
+45301,Ladderane,https://fortunatemaps.herokuapp.com/map/45301,89,53,33,971,half turn,25,7,8,4,2,2,16,4,6,58,0
+47905,JUNKY,https://fortunatemaps.herokuapp.com/map/47905,87,53,43,923,half turn,21,9,10,8,2,2,10,2,6,40,0
+78214,Double Whammy,https://fortunatemaps.herokuapp.com/map/78214,96,61,37,930,half turn,20,7,8,4,0,2,6,8,20,82,0
+7005,Untitled,https://fortunatemaps.herokuapp.com/map/7005,89,47,41,783,half turn,23,11,12,4,6,2,48,4,8,64,0
+7008,Lemon,https://fortunatemaps.herokuapp.com/map/7008,89,47,41,783,half turn,23,11,12,4,6,2,48,4,8,64,0
+8390,Fusion super overhaul lol,https://fortunatemaps.herokuapp.com/map/8390,88,59,35,859,half turn,22,7,12,4,10,2,22,6,6,42,0
+15140,Tiltshift,https://fortunatemaps.herokuapp.com/map/15140,90,59,27,971,half turn,27,8,10,4,10,2,4,0,8,50,0
+41872,Deus Volt,https://fortunatemaps.herokuapp.com/map/41872,92,55,57,971,half turn,28,8,12,0,6,2,34,10,8,48,0
+86053,Rora,https://fortunatemaps.herokuapp.com/map/86053,92,49,35,958,top and bottom,19,7,9,8,2,1,4,2,12,30,0
+85070,Killarney,https://fortunatemaps.herokuapp.com/map/85070,87,39,47,897,half turn,22,9,12,6,0,2,0,0,6,44,0
+48408,Built This Map,https://fortunatemaps.herokuapp.com/map/48408,91,49,35,937,half turn,18,7,12,6,4,0,10,4,10,90,0
+34889,Levitate,https://fortunatemaps.herokuapp.com/map/34889,90,49,35,959,half turn,22,10,10,2,10,2,16,4,6,76,0
+57053,,https://fortunatemaps.herokuapp.com/map/57053,94,53,29,855,half turn,19,7,8,2,4,2,10,4,14,100,0
+7003,Lemon,https://fortunatemaps.herokuapp.com/map/7003,89,47,41,783,half turn,23,11,12,4,6,2,48,4,8,64,0
+39493,Cinna,https://fortunatemaps.herokuapp.com/map/39493,89,53,31,887,half turn,17,7,8,6,2,2,10,2,6,44,0
+62805,SPACEX,https://fortunatemaps.herokuapp.com/map/62805,96,67,35,932,left and right,25,8,6,3,2,1,20,4,14,78,0
+14308,Spinvader,https://fortunatemaps.herokuapp.com/map/14308,89,47,27,920,left and right,22,10,6,4,6,2,10,6,4,36,0
+78409,Osiris (space edit),https://fortunatemaps.herokuapp.com/map/78409,89,55,28,941,left and right,25,10,12,3,0,2,4,4,10,66,0
+78225,The Horn,https://fortunatemaps.herokuapp.com/map/78225,93,51,39,895,half turn,20,8,6,4,0,2,6,10,8,92,0
+99288,Harlequin,https://fortunatemaps.herokuapp.com/map/99288,91,67,23,927,left and right,25,8,15,3,0,2,4,2,12,92,0
+75214,Chameleon,https://fortunatemaps.herokuapp.com/map/75214,86,35,43,889,half turn,19,9,10,4,0,2,4,0,12,44,0
+63353,C2,https://fortunatemaps.herokuapp.com/map/63353,93,59,33,965,left and right,21,7,7,6,3,1,8,4,6,48,0
+39495,Cinna,https://fortunatemaps.herokuapp.com/map/39495,89,53,31,885,half turn,17,7,8,6,2,2,10,2,12,34,0
+99101,Utopia I,https://fortunatemaps.herokuapp.com/map/99101,88,51,31,903,half turn,18,9,10,6,0,2,4,4,10,184,0
+77602,Deimos,https://fortunatemaps.herokuapp.com/map/77602,90,47,33,935,half turn,17,11,12,2,0,2,6,2,14,44,0
+15094,Osiris,https://fortunatemaps.herokuapp.com/map/15094,91,55,30,969,left and right,20,10,6,4,9,1,8,2,6,48,0
+29806,,https://fortunatemaps.herokuapp.com/map/29806,96,45,45,965,half turn,20,6,8,0,2,2,12,8,4,50,0
+85325,Ballygobackwards,https://fortunatemaps.herokuapp.com/map/85325,88,51,33,953,half turn,28,9,12,4,0,2,0,2,8,76,0
+36635,Les Pays d'en Haut,https://fortunatemaps.herokuapp.com/map/36635,92,37,37,782,half turn,24,10,8,4,4,2,34,10,8,32,0
+41024,comoP (no mars balls),https://fortunatemaps.herokuapp.com/map/41024,88,47,35,901,left and right,21,7,13,4,0,2,10,2,8,60,0
+94172,Wamble,https://fortunatemaps.herokuapp.com/map/94172,94,53,29,859,half turn,19,7,6,2,2,2,10,4,18,100,0
+87830,Martello,https://fortunatemaps.herokuapp.com/map/87830,90,53,39,953,half turn,18,9,14,0,0,2,0,2,10,24,0
+20164,Flap,https://fortunatemaps.herokuapp.com/map/20164,88,45,31,833,half turn,21,11,10,4,8,2,22,4,8,10,0

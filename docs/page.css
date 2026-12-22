@@ -1,0 +1,47 @@
+:root { color-scheme: dark; --back: #0e1114; --card: #191e23; --soft: #a9b4bc; --text: #eef2f4; --main: #f2b84b; --red: #ff6a6a; --blue: #69a5ff; }
+[hidden] { display: none !important; }
+* { box-sizing: border-box; }
+body { margin: 0; color: var(--text); background: radial-gradient(1200px 700px at 50% 0, #26303a, var(--back)) no-repeat var(--back); font: 17px/1.5 system-ui, sans-serif; }
+main { max-width: 900px; margin: 0 auto; padding: 24px 16px 48px; }
+h1, h2, p { margin: 0; } h1 { font-size: clamp(34px, 7vw, 60px); line-height: 1.1; } h2 { font-size: 28px; margin-bottom: 12px; }
+header p, .small { color: var(--soft); } .small { font-size: 15px; margin-top: 10px; } a { color: var(--main); }
+section { margin-top: 28px; } section + section { margin-top: 56px; } footer { margin-top: 56px; } footer a { display: inline-block; }
+.play { background: var(--card); border-radius: 20px; padding: clamp(16px, 4vw, 32px); }
+button, select { font: inherit; min-height: 44px; padding: 8px 18px; color: var(--text); background: #28313a; border: 1px solid #44505a; border-radius: 10px; }
+button { cursor: pointer; } button.main { background: var(--main); border-color: var(--main); color: #1c1404; font-weight: 700; }
+:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+.pick { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 16px; } .pick label { display: grid; gap: 4px; color: var(--soft); font-size: 15px; } .pick select { max-width: calc(100vw - 32px); }
+button, select, input[type=search] { font: inherit; min-height: 44px; padding: 8px 18px; color: var(--text); background: #28313a; border: 1px solid #44505a; border-radius: 10px; }
+button { cursor: pointer; } button.main { background: var(--main); border-color: var(--main); color: #1c1404; font-weight: 700; }
+main { max-width: 1700px; } section, header, details { max-width: 1100px; } input[type=range] { width: 100%; min-height: 44px; }
+.moods { display: flex; flex-wrap: wrap; gap: 10px; margin: 24px 0 14px; } .moods button { font-size: 19px; min-height: 54px; } .moods [aria-pressed=true] { background: var(--text); color: var(--back); }
+summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; color: var(--main); } .pick { align-items: end; } .pick select, .pick input[type=search] { width: 190px; }
+.tick { display: flex !important; align-items: center; min-height: 44px; } .tick input { width: 22px; height: 22px; }
+#found { margin: 8px 0 14px; color: var(--soft); } .mid { text-align: center; margin-top: 24px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 18px; }
+.card { display: flex; flex-direction: column; background: var(--card); border: 2px solid #2c343b; border-radius: 14px; overflow: hidden; } .card:hover { border-color: var(--main); }
+.pic { display: block; width: 100%; aspect-ratio: 4 / 3; padding: 10px; background: #07090c; border: 0; border-radius: 0; } .pic img { display: block; width: 100%; height: 100%; object-fit: contain; color: var(--soft); } .pic img:not([src]) { visibility: hidden; }
+.text { display: grid; gap: 2px; padding: 10px 16px 6px; } .text strong { font-size: 20px; overflow-wrap: anywhere; } .kind, .maker { color: var(--soft); font-size: 15px; overflow-wrap: anywhere; } .fact { font-size: 16px; } .text > a { display: inline-flex; align-items: center; min-height: 44px; font-size: 15px; justify-self: start; }
+.who { display: inline-block; min-height: 24px; }
+.text > .edit, .under .edit, #words .edit { display: inline-flex; align-items: center; min-height: 44px; margin: 6px 14px 0 0; padding: 0 18px; border-radius: 10px; background: var(--main); color: #1c1404; font-weight: 700; text-decoration: none; }
+.big .pic { aspect-ratio: auto; height: clamp(240px, calc(100vh - 200px), min(760px, 80vw)); } .under { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; justify-content: space-between; padding: 14px 18px; } .under h2 { margin: 0; overflow-wrap: anywhere; } .under p { color: var(--soft); } .keys { display: flex; flex-wrap: wrap; gap: 10px; }
+#q { width: 100%; max-width: 1100px; margin-top: 22px; min-height: 58px; font-size: 20px; } .try a { display: inline-block; padding: 4px 0; }
+#chips, #by { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; } #chips { margin-top: 10px; } #chips button { border-color: var(--main); } #by { margin: 8px 0; justify-content: space-between; } #by h2 { margin: 0; overflow-wrap: anywhere; }
+.bar { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; margin: 8px 0 14px; } .bar #found { margin: 0 auto 0 0; } .bar label { color: var(--soft); font-size: 15px; }
+dialog { width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: #07090c; color: var(--text); } dialog[open] { display: flex; flex-direction: column; }
+.top { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; justify-content: space-between; padding: 8px 14px; background: var(--card); } .top h2 { margin: 0; font-size: 22px; overflow-wrap: anywhere; }
+#field { flex: 1; min-height: 0; width: 100%; touch-action: none; cursor: grab; } #field:active { cursor: grabbing; }
+#words { margin: 0; padding: 8px 14px; background: var(--card); max-height: 32vh; overflow: auto; } #words p { margin: 0; } #words a { display: inline-block; padding: 10px 14px 10px 0; }
+.weights { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 6px 28px; margin-top: 16px; } .weights label { display: block; }
+/* choose exactly: two sliders lie on one line, only their knobs can be held */
+#exact { max-width: none; margin: 4px 0 10px; } #exact[open] { background: var(--card); border-radius: 14px; padding: 4px 18px 0; } #exact summary { font-size: 19px; font-weight: 600; } h3 { font-size: 18px; margin: 14px 0 6px; }
+.ranges { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr)); gap: 4px 34px; } .range > span { display: block; font-size: 16px; color: var(--soft); min-height: 24px; } .range.set > span { color: var(--main); }
+.track { position: relative; height: 44px; margin: 0 2px; } .track::before, .track i { content: ''; position: absolute; top: 20px; height: 4px; border-radius: 2px; background: #44505a; left: 0; right: 0; } .track i { background: var(--main); }
+.track input { position: absolute; inset: 0; width: 100%; height: 44px; margin: 0; background: none; appearance: none; -webkit-appearance: none; pointer-events: none; }
+.track input::-webkit-slider-runnable-track { background: none; height: 44px; } .track input::-moz-range-track { background: none; }
+.track input::-webkit-slider-thumb { appearance: none; -webkit-appearance: none; pointer-events: auto; width: 28px; height: 44px; border: 0; background: radial-gradient(circle, var(--text) 11px, transparent 12px); cursor: grab; } .track input::-moz-range-thumb { pointer-events: auto; width: 28px; height: 44px; border: 0; border-radius: 0; background: radial-gradient(circle, var(--text) 11px, transparent 12px); cursor: grab; }
+.picks { display: flex; flex-wrap: wrap; gap: 6px; padding: 4px 0 8px; } .picks button { font-size: 15px; padding: 6px 12px; } .picks [aria-pressed=true], .keys [aria-pressed=true] { border-color: var(--main); color: var(--main); }
+.foot { position: sticky; bottom: 0; z-index: 3; display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; margin: 8px -18px 0; padding: 10px 18px; background: #222a31; border-radius: 0 0 14px 14px; } #tally { margin-right: auto; font-size: 20px; font-weight: 700; }
+#words dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px 18px; margin: 6px 0; } dt, dd { margin: 0; } dd { font-size: 22px; font-weight: 700; color: var(--text); line-height: 1.2; } #words dl span { display: block; line-height: 1.35; } #words .how { color: var(--text); font-size: 18px; } #words p > a { padding: 4px 14px 4px 0; } #words .credit a { padding-right: 0; } @media (min-width: 700px) { .range.wide { grid-column: span 2; } }
+/* on a phone the buttons are one row to swipe, so the maps start on the first screen */
+@media (max-width: 600px) { .moods { flex-wrap: nowrap; overflow-x: auto; margin: 12px -16px; padding: 0 16px 4px; } .moods button { flex: none; font-size: 17px; min-height: 46px; } #q { font-size: 17px; } .foot { gap: 8px; } .foot button { font-size: 15px; padding: 8px 11px; } #tally { font-size: 17px; } }
