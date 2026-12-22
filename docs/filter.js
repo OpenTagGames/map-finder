@@ -34,6 +34,8 @@ function settle() {
   if (numbers) tests.push((i) => D.m_n[i] > 0);
 }
 export const fits = (i) => tests.every((t) => t(i));
+export const withNumbers = () => numbers;
+export function setNumbers(on) { numbers = on; settle(); show(); }
 /* the facts that were chosen, so the cards can name them */
 export const chosen = () => Object.keys(FIELDS).filter((k) => !open(k));
 export function clear() { for (const k of Object.keys(ranges)) delete ranges[k]; symmetry.clear(); flag = ''; numbers = false; settle(); show(); }

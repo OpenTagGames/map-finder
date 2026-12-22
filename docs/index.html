@@ -5,31 +5,47 @@
 <title>Map finder</title>
 <meta name="description" content="Find a map of the classic flag game by how it plays: tight or open, small or large, with or without boosts.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M9 28V4l16 6-16 6' fill='%23f2b84b' stroke='%23f2b84b' stroke-width='3'/%3E%3C/svg%3E">
+<meta name="play-in" content="https://opentaggames.github.io/rolling-flags-rs/">
 <meta name="open-in-editor" content="https://classic-map-editor.pages.dev/#f=">
 <link rel="stylesheet" href="page.css">
+<header>
+  <h1>Map finder</h1>
+  <input type="search" id="q" disabled autocomplete="off" aria-label="Search by name, maker, number or an idea" placeholder="Name, maker, number or an idea"><datalist id="authors"></datalist>
+  <a class="code" href="https://github.com/OpenTagGames/map-finder" aria-label="Code on GitHub"><svg viewBox="0 0 16 16" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/></svg><span>Code on GitHub</span></a>
+</header>
 <main>
-  <header><h1>Map finder</h1><p id="count">Reading the index.</p></header>
-  <input type="search" id="q" disabled autocomplete="off" aria-label="Search by name, maker, number or an idea" placeholder="Name, maker, number or an idea">
-  <p class="small try">Try: <a href="#" data-q="small neutral flag map with portals and no spikes">small neutral flag map with portals and no spikes</a> · <a href="#" data-q="long lanes, boosts behind the base">long lanes, boosts behind the base</a> · <a href="#" data-q="like Pilot">like Pilot</a></p>
-  <div class="moods" id="moods"></div>
-  <details id="exact" hidden>
-    <summary>Choose exactly</summary>
+  <div class="controls">
+    <div class="by" id="kinds" role="group" aria-label="What to search by"><button data-in="" aria-pressed="true">All</button><button data-in="name" aria-pressed="false">Name</button><button data-in="author" aria-pressed="false">Author</button><button data-in="idea" aria-pressed="false">Idea</button></div>
+    <button id="numbers" disabled aria-pressed="false">Maps with match numbers (122)</button>
+    <select id="mood" disabled aria-label="How it plays"><option value="">Any style</option></select>
+    <button id="more" disabled aria-expanded="false" aria-controls="exact">More filters</button>
+    <p id="found" role="status"></p>
+    <select id="sort" disabled aria-label="Sort by"></select><button id="way" hidden></button>
+  </div>
+  <div id="exact" hidden>
+    <p class="small try">Ideas to search for: <a href="#" data-q="small neutral flag map with portals and no spikes">small neutral flag map with portals and no spikes</a> · <a href="#" data-q="long lanes, boosts behind the base">long lanes, boosts behind the base</a> · <a href="#" data-q="like Pilot">like Pilot</a></p>
     <div id="sliders"></div>
+    <p class="small" id="why">Only maps with 30 or more public matches among the newest 200,000 have match numbers; all others were played less in that time, or never.</p>
+    <label>Textures <select id="pack"></select></label>
     <div class="foot"><p id="tally" role="status"></p><button id="see">Show them</button><button id="clear">Clear all</button></div>
-  </details>
+  </div>
   <div id="chips" aria-live="polite"></div>
   <div id="by" hidden><h2 id="whose"></h2><button id="all">All maps</button></div>
-  <div class="bar"><p id="found" role="status"></p><label>Sort <select id="sort" disabled></select></label><button id="way" hidden></button><label>Textures <select id="pack"></select></label></div>
   <div id="one" hidden></div>
   <div class="cards" id="cards"></div>
   <p class="mid"><button id="next" class="main">Twelve more</button></p>
+  <section>
+    <h2>About</h2>
+    <p id="count"></p>
+  </section>
   <section>
     <h2>What makes a map good for you?</h2>
     <p>The order above comes from a simple score. Move a bar, and the order changes at once.</p>
     <div class="weights" id="weights"></div>
     <p class="small">The score knows an arena from an empty box, and little more. It did not agree with what players like. <a href="https://github.com/OpenTagGames/map-finder/blob/main/QUALITY.md">How it is made and where it fails</a>.</p>
   </section>
-  <footer class="small">The maps belong to their makers. The pictures are drawn here from each map's tiles, with our own textures. Each card leads to the map's own page on <a href="https://fortunatemaps.herokuapp.com">Fortunate Maps</a>. The match numbers are our sums over about 200,000 matches collected by <a href="https://tagpro.eu">TagPro Analytics</a>, without any player's name. <a href="https://github.com/OpenTagGames/map-finder">Index, lists and tools</a>. An unofficial fan project.</footer>
+  <footer class="small">Only maps with 30 or more public matches among the newest 200,000 have match numbers. The maps belong to their makers. The pictures are drawn here from each map's tiles, with our own textures. Each card leads to the map's own page on <a href="https://fortunatemaps.herokuapp.com">Fortunate Maps</a>. The match numbers are our sums over about 200,000 matches collected by <a href="https://tagpro.eu">TagPro Analytics</a>, without any player's name. <a href="https://github.com/OpenTagGames/map-finder">Index, lists and tools</a>. An unofficial fan project.</footer>
+  <footer id="pages"><a aria-current="page">Map finder</a> <a href="https://classic-map-editor.pages.dev">Map editor</a> <a href="https://opentaggames.github.io/flag-texture-packs/">Texture packs</a> <a href="https://opentaggames.github.io/rolling-flags/">Rolling flags in TypeScript</a> <a href="https://opentaggames.github.io/rolling-flags-rs/">Rolling flags in Rust</a> <a href="https://github.com/OpenTagGames">Code on GitHub</a></footer>
 </main>
 <dialog id="big" aria-labelledby="title">
   <div class="top"><h2 id="title"></h2><div class="keys"><button id="out" aria-label="Zoom out">−</button><button id="in" aria-label="Zoom in">+</button><button id="fit">Whole map</button><button id="wires" aria-pressed="true">Wires</button><button id="pops" aria-pressed="true" hidden>Where players pop</button><button id="close" class="main">Close</button></div></div>

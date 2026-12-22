@@ -4,7 +4,7 @@
 
 **[Find a map](https://opentaggames.github.io/map-finder/)**: type a name, a maker, a number or an idea such as "small neutral flag map with portals and no spikes", "long lanes, boosts behind the base" or "like Pilot". Every map is drawn at its true tiles. One click shows it large, with zoom, pan and the wires from buttons to gates and between portals. A double click opens the map's own page.
 
-**Choose exactly** opens sliders for size, the way between the flags, the narrowest place and every kind of piece, with the number of maps that fit beside them. The whole search is in the address, so you can send it as a link. For 122 maps the page also tells how they play: length, captures, flag time, returns and pops against the average, and where on the map players pop.
+**Play now** on a card opens the map in [Rolling flags](https://opentaggames.github.io/rolling-flags-rs/), against bots: the whole map travels in the address, no server holds it. **More filters** opens sliders for size, the way between the flags, the narrowest place and every kind of piece, with the number of maps that fit beside them. The whole search is in the address, so you can send it as a link. For 122 maps the page also tells how they play: length, captures, flag time, returns and pops against the average, and where on the map players pop.
 
 90,887 maps from [Fortunate Maps](https://fortunatemaps.herokuapp.com), the community's map site, measured one by one.
 

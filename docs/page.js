@@ -61,7 +61,7 @@ async function show(img) {
   const at = +img.dataset.at, id = pack;
   try { const url = await picture(at); if (id === pack) { img.src = url; await img.decode(); img.dataset.done = id; } } catch { img.alt = 'The picture did not load.'; }
 }
-const near = new IntersectionObserver((all) => { for (const e of all) if (e.isIntersecting) { near.unobserve(e.target); show(e.target); } }, { rootMargin: '200px' });
+const near = new IntersectionObserver((all) => { for (const e of all) if (e.isIntersecting) { near.unobserve(e.target); (e.target.tagName === 'IMG' ? show : playable)(e.target); } }, { rootMargin: '200px' });
 /* the picture of a map: one click shows it large here, two clicks open its page on the map site */
 function framed(to, i) {
   const b = add(to, 'button', { className: 'pic', title: 'Click to see it large. Double click for its page on Fortunate Maps.' }), img = add(b, 'img', { alt: `Picture of ${called(i)}` });
@@ -72,8 +72,10 @@ function framed(to, i) {
 }
 /* where a map opens in a map editor, when the page names one: <meta name="open-in-editor" content="address, the map's number comes after it"> */
 const EDIT = document.querySelector('meta[name="open-in-editor"]')?.content;
-const link = (to, i) => { if (EDIT) add(to, 'a', { className: 'edit', href: EDIT + D.n[i], textContent: 'Open in the editor' }); return site(to, i); };
-const site = (to, i) => add(to, 'a', { href: page(i), target: '_blank', rel: 'noopener', textContent: 'Fortunate Maps' });
+/* the game opens with this map; its address is made when the picture is, so a click needs no wait */
+async function playable(a) { try { const at = +a.dataset.at, { address } = await import('./play.js'), url = await address(await map(at), { name: a.dataset.name, maker: a.dataset.maker, number: +a.dataset.n }); if (url) { a.href = url; a.classList.remove('wait'); } else a.textContent = 'Too large to play'; } catch { a.remove(); } }
+const link = (to, i) => { const a = add(to, 'a', { className: 'edit play wait', target: '_blank', rel: 'noopener', textContent: 'Play now' }); Object.assign(a.dataset, { at: place(i), n: D.n[i], name: called(i), maker: maker(i) ?? '' }); near.observe(a); if (EDIT) add(to, 'a', { className: 'edit', target: '_blank', rel: 'noopener', href: EDIT + D.n[i], textContent: 'Open in the editor' }); return site(to, i); };
+const site = (to, i) => add(to, 'a', { href: page(i), target: '_blank', rel: 'noopener', textContent: 'Map site', title: 'This map on Fortunate Maps' });
 function by(to, i) { const who = maker(i); if (!who) return; add(to, 'span', { textContent: 'by ' }); add(to, 'a', { href: `#by=${encodeURIComponent(who)}`, className: 'who', textContent: who }); }
 /* ---------- words for the facts: the two or three that match what was picked ---------- */
 const many = (v, one, more = `${one}s`) => `${v ? num(v) : 'No'} ${v === 1 ? one : more}`;
@@ -99,6 +101,8 @@ function tone(j) {
 const listed = (all) => (all.length > 1 ? `${all.slice(0, -1).join(', ')} and ${all.at(-1)}` : all[0]);
 const plays = (j, most = 9) => { const t = tone(j).slice(0, most); return t.length ? `How it plays: ${listed(t)} than the average.` : 'How it plays: much like the average.'; };
 const from = (n) => `${num(n)} public matches`;
+/* the one line on a card */
+const brief = (j) => { const t = tone(j).filter((w) => !w.endsWith('captures')).slice(0, 2); return `${P.caps[j].toFixed(1)} captures a match, ${t.length ? `${listed(t)} than average` : 'plays like the average'}, ${num(P.n[j])} matches`; };
 const say = (i, k) => (WORDS[k] ? WORDS[k](i) : piece(i, k));
 const TELLS = { 'Tight lanes': ['narrow', 'size'], 'Wide open': ['narrow', 'size'], 'Small and quick': ['size', 'way'], 'A long way home': ['way', 'size'], 'Boosts everywhere': ['boosts', 'way'], 'No boosts at all': ['boosts', 'bombs', 'size'], 'Portal maze': ['portals', 'narrow'], 'Spike garden': ['spikes', 'narrow'] };
 function facts(i) {
@@ -113,10 +117,10 @@ const MOODS = {
   'Tight lanes': (i) => D.narrowest[i] >= 2 && D.narrowest[i] <= 6 && D.floor[i] > 400, 'Wide open': (i) => D.narrowest[i] >= 12 && D.wall_shape[i] < 2.2 && D.floor[i] > 400, 'Small and quick': (i) => D.floor[i] >= 250 && D.floor[i] < 460 && D.flag_steps[i] > 8,
   'A long way home': (i) => D.flag_steps[i] >= 55, 'Boosts everywhere': (i) => D.boosts[i] >= 16, 'No boosts at all': (i) => !D.boosts[i] && !D.bombs[i] && D.floor[i] > 500, 'Portal maze': (i) => D.portals[i] >= 6, 'Spike garden': (i) => D.spikes[i] >= 40, 'Surprise me': () => true,
 };
-let mood = '', shown = 12, list = [], seed = 1, asked = { chips: [], tests: [] }, who = '';
+let within = '', mood = '', shown = 12, list = [], seed = 1, asked = { chips: [], tests: [] }, who = '';
 /* name in the address: [title, the fact, what "down" and "up" are called]. A map without the fact comes last either way */
 const MOST = ['Most first', 'Fewest first'], LONG = ['Longest first', 'Shortest first'], SORTS = {
-  best: ['Best fit'], name: ['Name', null, ['A to Z', 'Z to A']], new: ['Age', 'n', ['Newest first', 'Oldest first']], plays: ['Games played in all', 'plays', MOST],
+  best: ['Best fit'], plays: ['Most played', 'plays', MOST], name: ['Name', null, ['A to Z', 'Z to A']], new: ['Age', 'n', ['Newest first', 'Oldest first']],
   size: ['Size', 'floor', ['Largest first', 'Smallest first']], way: ['Way between the flags', 'flag_steps', LONG], narrow: ['Narrowest place', 'narrowest', ['Widest first', 'Tightest first']],
   boosts: ['Boosts', 'boosts', MOST], spikes: ['Spikes', 'spikes', MOST], portals: ['Portals', 'portals', MOST], gates: ['Gates', 'gates', MOST], bombs: ['Bombs', 'bombs', MOST], powerups: ['Power-ups', 'powerups', MOST],
   symmetry: ['Symmetry', 'match', ['Most alike first', 'Least alike first']], flag: ['Kind of flag', 'nf', ['Neutral flag first', 'Two flags first']],
@@ -150,9 +154,9 @@ function madeBy(q) { let best = '', value = 9; makers().forEach((m, k) => { cons
 /* every map that fits the field, the mood and the maker, with its rank; kept, so a slider only has to go through these */
 let kept = { key: '' };
 function base() {
-  const q = $('q').value, key = JSON.stringify([q, mood, seed, who, weight]);
+  const q = $('q').value, key = JSON.stringify([q, within, mood, seed, who, weight]);
   if (kept.key === key) return kept;
-  const asked = who ? { chips: [], tests: [], like: -1, maker: who, words: '', number: 0, plays: false } : parse(q, { isName, maker: madeBy, map: named });
+  const asked = who ? { chips: [], tests: [], like: -1, maker: who, words: '', number: 0, plays: false } : within === 'name' || within === 'author' ? { chips: [], tests: [], like: -1, maker: '', words: plain(q), number: 0, plays: false } : parse(q, { isName: within === 'idea' ? () => false : isName, maker: madeBy, map: named });
   const f = MOODS[mood], w = asked.words, chance = (i) => { let x = Math.imul(i + 1, 2654435761) ^ seed; x = Math.imul(x ^ (x >>> 15), 2246822519); return ((x ^ (x >>> 13)) >>> 0) / 2 ** 32; };
   const plainly = !w && !asked.maker && !asked.number, like = asked.like, found = [];
   for (let i = 0; i < N; i++) {
@@ -160,7 +164,7 @@ function base() {
     if (asked.maker && maker(i) !== asked.maker) continue;
     let rank = 0;
     if (w) {
-      const c = names()[i] ? close(names()[i], w) : -1, a = makers()[D.author[i]], m = a ? close(a, w) : -1;
+      const c = within !== 'author' && names()[i] ? close(names()[i], w) : -1, a = makers()[D.author[i]], m = within !== 'name' && a ? close(a, w) : -1;
       if (c < 0 && m < 0) continue;
       rank = -1000 * Math.min(c < 0 ? 9 : c, m < 0 ? 9 : m + 0.5) + 100 * Math.log10(1 + D.plays[i]);
     }
@@ -186,12 +190,13 @@ function find() {
   const by_ = order(asked.plays ? 'plays' : $('sort').value);
   if (by_ && mood !== 'Surprise me') list.sort(by_);
   const words = SORTS[$('sort').value][2]; $('way').hidden = !words; if (words) $('way').textContent = words[+up];
+  $('numbers').setAttribute('aria-pressed', String(F.withNumbers()));
   shown = 12; at = 0; write(); draw(0);
 }
 /* the whole search is in the address, so it can be sent as a link */
 function write() {
   const to = new URLSearchParams();
-  if (who) to.set('by', who); else if ($('q').value.trim()) to.set('q', $('q').value.trim());
+  if (who) to.set('by', who); else if ($('q').value.trim()) { to.set('q', $('q').value.trim()); if (within) to.set('in', within); }
   if (mood) to.set('mood', mood); if (mood === 'Surprise me') to.set('seed', seed);
   F.write(to);
   if ($('sort').value !== 'best') to.set('sort', $('sort').value + (up ? '.up' : ''));
@@ -204,10 +209,11 @@ const about = (i) => `${D.nf[i] ? 'Neutral flag' : 'Two flags'}, ${D.width[i]} b
 function card(to, i) {
   const c = add(to, 'article', { className: 'card' });
   framed(c, i); const t = add(c, 'div', { className: 'text' });
-  add(t, 'strong', { textContent: called(i) }); by(add(t, 'span', { className: 'maker' }), i); add(t, 'span', { className: 'kind', textContent: about(i) });
-  for (const f of facts(i)) add(t, 'span', { className: 'fact', textContent: f });
-  const j = played(i); if (j >= 0) { add(t, 'span', { className: 'fact', textContent: plays(j, 2) }); add(t, 'span', { className: 'kind', textContent: `From ${from(P.n[j])}.` }); }
-  link(t, i);
+  const top = add(t, 'p', { className: 'name' }); add(top, 'strong', { textContent: called(i), title: called(i) }); by(add(top, 'span', { className: 'maker' }), i);
+  add(t, 'span', { className: 'kind', textContent: about(i) });
+  const j = played(i);
+  add(t, 'span', { className: j >= 0 ? 'fact numbers' : 'fact', textContent: j >= 0 ? brief(j) : facts(i).slice(0, 2).join(', ') });
+  link(add(t, 'div', { className: 'go' }), i);
 }
 function chips() {
   const box = $('chips'); box.replaceChildren();
@@ -342,7 +348,23 @@ big.onclose = () => { opened++; art = null; };
 addEventListener('resize', () => art && whole_view());
 
 /* ---------- the page ---------- */
-const pressed = () => { for (const o of $('moods').children) o.setAttribute('aria-pressed', String(o.textContent === mood)); };
+const HINT = { '': 'Name, maker, number or an idea', name: 'The name of a map', author: 'The name of a maker', idea: 'For example: small, with portals and no spikes' };
+function search_by(k) {
+  within = Object.hasOwn(HINT, k) ? k : ''; $('q').placeholder = HINT[within]; within === 'author' ? $('q').setAttribute('list', 'authors') : $('q').removeAttribute('list');
+  for (const b of $('kinds').querySelectorAll('button')) b.setAttribute('aria-pressed', String(b.dataset.in === within)); complete();
+}
+/* the makers that fit what is typed, those with the most maps first */
+let busy = null;
+function complete() {
+  if (within !== 'author' || !whole) return;
+  if (!busy) { busy = new Uint32Array(D.authors.length); for (const a of D.author) busy[a]++; }
+  const q = plain($('q').value), fit = []; makers().forEach((m, k) => { if (m && m.includes(q)) fit.push(k); });
+  fit.sort((a, b) => makers()[b].startsWith(q) - makers()[a].startsWith(q) || busy[b] - busy[a]);
+  $('authors').replaceChildren(...fit.slice(0, 30).map((k) => Object.assign(document.createElement('option'), { value: D.authors[k], label: maps(busy[k]) })));
+}
+for (const b of $('kinds').querySelectorAll('button')) { b.disabled = true; b.onclick = () => { who = ''; search_by(b.dataset.in); find(); $('q').focus(); }; }
+$('numbers').onclick = () => { const on = !F.withNumbers(); F.setNumbers(on); if (mood === 'Surprise me') { mood = ''; pressed(); } find(); };
+const pressed = () => { for (const o of [$('mood')]) o.value = mood; };
 /* take the search out of the address; false when it is the one on screen already */
 function route() {
   const hash = location.hash.slice(1); if (hash === told) return false;
@@ -350,17 +372,18 @@ function route() {
   who = from_.get('by') ?? ''; $('q').value = who ? '' : from_.get('q') ?? ''; mood = Object.hasOwn(MOODS, m) ? m : ''; seed = parseInt(from_.get('seed'), 10) || seed;
   $('sort').value = Object.hasOwn(SORTS, k) && !$('sort').querySelector(`[value=${k}]`)?.disabled ? k : 'best'; up = turn === 'up';
   WEIGHT.forEach((v, j) => { weight[j] = w.length === 6 && w[j] >= 0 && w[j] <= 50 ? w[j] : v; $('weights').querySelectorAll('input')[j].value = weight[j]; });
-  F.read(from_);
+  F.read(from_); search_by(who || !from_.get('q') ? '' : from_.get('in') ?? '');
   pressed(); if (big.open) big.close(); return true;
 }
 /* a new search from a link on the page: everything else is taken away */
-function plainly_() { who = ''; mood = ''; F.clear(); pressed(); }
-for (const m of Object.keys(MOODS)) { const b = add($('moods'), 'button', { textContent: m }); b.disabled = true; b.setAttribute('aria-pressed', 'false'); b.onclick = () => { if (m === 'Surprise me') { mood = m; seed = (Math.random() * 2 ** 31) | 0; } else mood = mood === m ? '' : m; pressed(); find(); }; }
+function plainly_() { search_by(''); who = ''; mood = ''; F.clear(); pressed(); }
+for (const m of Object.keys(MOODS)) add($('mood'), 'option', { value: m, textContent: m });
+$('mood').onchange = () => { mood = $('mood').value; if (mood === 'Surprise me') seed = (Math.random() * 2 ** 31) | 0; find(); };
 for (const [id, name] of Object.entries(PACKS)) add($('pack'), 'option', { value: id, textContent: name });
 $('pack').value = pack;
 $('pack').onchange = () => { pack = $('pack').value; try { localStorage.setItem('pack', pack); } catch { /* no storage */ } for (const img of document.querySelectorAll('.pic img')) { delete img.dataset.done; near.observe(img); } };
-for (const [k, [name]] of Object.entries(SORTS)) add($('sort'), 'option', { value: k, textContent: name });
-let wait; $('q').oninput = () => { clearTimeout(wait); wait = setTimeout(() => { who = ''; find(); }, 250); };
+for (const [k, [name]] of Object.entries(SORTS)) add($('sort'), 'option', { value: k, textContent: k === 'best' ? 'Sort: best fit' : name });
+let wait; $('q').oninput = () => { complete(); clearTimeout(wait); wait = setTimeout(() => { who = ''; find(); }, 250); };
 $('sort').onchange = () => { up = false; find(); };
 $('way').onclick = () => { up = !up; find(); };
 $('clear').onclick = () => { F.clear(); find(); };
@@ -375,7 +398,7 @@ Object.keys(PARTS).forEach((k, j) => { const l = add($('weights'), 'label', { te
 /* the first screen, then everything else behind it */
 take(await (await fetch('data/front.json')).json());
 const N_ALL = D.total;
-$('count').textContent = `${num(N_ALL)} maps, drawn tile by tile. How should yours play?`;
+$('count').textContent = `${num(N_ALL)} maps, drawn tile by tile. Search by name, author, number or an idea in plain words. Click a picture to see the map large, with wires and match numbers. Play now opens it in Rolling flags, against bots.`;
 list = [...D.n.keys()];
 if (location.hash.length > 1) { count(); $('next').hidden = true; } else draw(0);   // a search sent as a link shows its own maps, not the start ones first
 document.body.dataset.first = '1';
@@ -387,10 +410,10 @@ try {
   /* the match numbers beside the other facts: nothing where there are none */
   for (const k of ['n', ...Object.keys(FIGURES)]) { D[`m_${k}`] = new Float64Array(N).fill(NaN); P?.map.forEach((i, j) => { D[`m_${k}`][i] = P[k][j]; }); }
   P?.map.forEach((i, j) => { D.plays[i] = P.all[j]; });   // counted for exactly this version, where the older count joined by name
-  D.m_any = P?.map.length ?? 0;
+  D.m_any = P?.map.length ?? 0; $('numbers').hidden = $('why').hidden = !D.m_any; $('numbers').textContent = `Maps with match numbers (${D.m_any})`;
   let turn = 0; F.build($('sliders'), D, { changed: find, moved: () => { cancelAnimationFrame(turn); turn = requestAnimationFrame(() => tally(fitting().length)); } });
   if (!P) for (const o of $('sort').options) o.disabled = !!SORTS[o.value][1]?.startsWith('m_');
-  $('exact').hidden = false;
-  for (const b of document.querySelectorAll('#moods button, #weights input, #q, #sort')) b.disabled = false;
+  $('more').onclick = () => { const open = $('exact').hidden; $('exact').hidden = !open; $('more').setAttribute('aria-expanded', String(open)); };
+  for (const b of document.querySelectorAll('#mood, #numbers, #more, #kinds button, #weights input, #q, #sort')) b.disabled = false;
   route(); find(); document.body.dataset.ready = '1';
 } catch { $('found').textContent = 'The index did not load. Load the page again to search.'; }
